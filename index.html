@@ -8,95 +8,98 @@
 <title>日本7天6晚｜东京·河口湖·大阪USJ（12.26–1.1）</title>
 <style>
 :root{
-  --bg:#f4f5f7;--card:#fff;--text:#1d2330;--muted:#667085;--line:#e4e7ec;--soft:#f2f4f7;--nav:rgba(244,245,247,.92);
+  --bg:#f3f4f6;--card:#fff;--text:#1d2330;--muted:#667085;--line:#e4e7ec;--soft:#f2f4f7;--nav:rgba(243,244,246,.9);
   --red:#d92d20;--ok:#079455;
   --tk:#2563eb;--tk-s:#ebf1ff;
   --fj:#0e8a6a;--fj-s:#e4f5ee;
   --os:#dc5f12;--os-s:#fff2e8;
+  --on-c:#fff;
   --warn:#fff7e0;--warn-bd:#f0b429;
   --tip:#edf4ff;--tip-bd:#5b8def;
   --now-bg:#fde8e7;--now-tx:#b42318;--date-bg:#fff0d4;--date-tx:#8f5400;
-  --shadow:0 1px 2px rgba(16,24,40,.04),0 2px 6px rgba(16,24,40,.05);
+  --shadow:0 1px 2px rgba(16,24,40,.04),0 3px 10px rgba(16,24,40,.05);
 }
 @media screen and (prefers-color-scheme:dark){
   :root{
-    --bg:#0f1216;--card:#181c23;--text:#e8eaef;--muted:#98a2b3;--line:#2a303a;--soft:#20252e;--nav:rgba(15,18,22,.92);
+    --bg:#0f1216;--card:#181c23;--text:#e8eaef;--muted:#98a2b3;--line:#2a303a;--soft:#20252e;--nav:rgba(15,18,22,.9);
     --red:#ff6b5e;--ok:#4ad295;
     --tk:#6d9cff;--tk-s:#18233b;
     --fj:#3cc49f;--fj-s:#122b24;
     --os:#ff8d4d;--os-s:#352214;
+    --on-c:#0b0e12;
     --warn:#33290f;--tip:#15243a;
     --now-bg:#4a2023;--now-tx:#ffb0b0;--date-bg:#43320f;--date-tx:#ffd27a;
     --shadow:none;
   }
 }
 *{box-sizing:border-box}
-html{scroll-behavior:smooth;scroll-padding-top:56px;-webkit-text-size-adjust:100%}
+html{scroll-behavior:smooth;scroll-padding-top:62px;-webkit-text-size-adjust:100%}
 body{margin:0;background:var(--bg);color:var(--text);font:15.5px/1.65 -apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans CJK SC","Segoe UI",sans-serif}
 a{color:var(--tk);text-decoration:none;overflow-wrap:anywhere}
 b,strong{font-weight:650}
 p{margin:6px 0}
 ul,ol{margin:6px 0;padding-left:1.25em}
 li{margin:2px 0}
-h2{display:flex;align-items:center;gap:8px;font-size:19px;line-height:1.4;margin:0 0 10px}
+h2{display:flex;align-items:center;gap:8px;font-size:19px;line-height:1.4;margin:0 0 12px}
 h2::before{content:"";flex:none;width:4px;height:18px;border-radius:2px;background:var(--red)}
 h3{font-size:16.5px;line-height:1.45;margin:0}
 .wrap{max-width:860px;margin:0 auto;padding:0 16px}
-main.wrap{padding-top:16px;padding-bottom:8px}
-section{margin:26px 0}
+main.wrap{padding-top:2px;padding-bottom:8px}
+section{margin:28px 0}
 .hint{font-size:13px;color:var(--muted);margin:8px 2px}
 
 /* 头图 */
-.hero{background:linear-gradient(135deg,#17233d 0%,#352653 58%,#86203a 100%);color:#fff;padding:24px 0 20px}
+.hero{background:linear-gradient(135deg,#17233d 0%,#352653 58%,#86203a 100%);color:#fff;padding:22px 0 18px}
 .kicker{margin:0 0 2px;font-size:13.5px;opacity:.85}
-.hero h1{margin:0 0 4px;font-size:24px;line-height:1.35}
+.hero h1{margin:0 0 4px;font-size:25px;line-height:1.3}
 .hero .sub{margin:0 0 14px;font-size:14px;opacity:.82}
 .route{display:flex;flex-wrap:wrap;align-items:center;gap:6px;font-size:14px}
-.route .stop{background:#fff;color:#1d2330;border-radius:8px;padding:2px 10px;font-weight:650}
+.route .stop{background:#fff;color:#1d2330;border-radius:8px;padding:2px 10px;font-weight:650;line-height:1.65}
 .route .stop small{font-weight:400;color:#667085;font-size:12.5px}
 .route .tk{box-shadow:inset 4px 0 0 #2563eb}
 .route .fj{box-shadow:inset 4px 0 0 #0e8a6a}
 .route .os{box-shadow:inset 4px 0 0 #dc5f12}
 .route .arr{opacity:.75}
 .hero-foot{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;margin-top:14px;font-size:13px}
-.status{background:#fff;color:#17233d;border-radius:999px;padding:3px 14px;font-weight:700;font-size:14px}
+.status{display:inline-flex;align-items:center;min-height:34px;background:#fff;color:#17233d;border-radius:999px;padding:0 15px;font-weight:700;font-size:14px}
 .status[hidden]{display:none}
 .tz{opacity:.8}
 
 /* 目录 */
-.toc{position:sticky;top:0;z-index:20;background:var(--nav);-webkit-backdrop-filter:saturate(180%) blur(10px);backdrop-filter:saturate(180%) blur(10px);border-bottom:1px solid var(--line)}
-.toc .wrap{position:relative;display:flex;gap:6px;overflow-x:auto;padding:8px 16px;scrollbar-width:none}
+.toc{position:sticky;top:0;z-index:20;background:var(--nav);-webkit-backdrop-filter:saturate(180%) blur(12px);backdrop-filter:saturate(180%) blur(12px);border-bottom:1px solid var(--line)}
+.toc .wrap{position:relative;display:flex;gap:6px;overflow-x:auto;padding:8px 16px;scrollbar-width:none;-webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 28px),transparent);mask-image:linear-gradient(90deg,#000 calc(100% - 28px),transparent)}
 .toc .wrap::-webkit-scrollbar{display:none}
-.toc a{flex:none;font-size:13.5px;line-height:1.6;padding:3px 11px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--text)}
+.toc .wrap::after{content:"";flex:none;width:14px}
+.toc a{flex:none;display:flex;align-items:center;min-height:34px;padding:0 13px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--text);font-size:14px;font-weight:600}
 .toc a.tk{color:var(--tk)}
 .toc a.fj{color:var(--fj)}
 .toc a.os{color:var(--os)}
 .toc a.on{background:var(--text);border-color:var(--text);color:var(--bg)}
-.toc a.tk.on{background:var(--tk);border-color:var(--tk);color:#fff}
-.toc a.fj.on{background:var(--fj);border-color:var(--fj);color:#fff}
-.toc a.os.on{background:var(--os);border-color:var(--os);color:#fff}
+.toc a.tk.on{background:var(--tk);border-color:var(--tk);color:var(--on-c)}
+.toc a.fj.on{background:var(--fj);border-color:var(--fj);color:var(--on-c)}
+.toc a.os.on{background:var(--os);border-color:var(--os);color:var(--on-c)}
 .toc a.today{box-shadow:0 0 0 2px var(--red)}
 
 /* 全程一览 */
-.ov{list-style:none;margin:0;padding:0;background:var(--card);border:1px solid var(--line);border-radius:14px;box-shadow:var(--shadow);overflow:hidden}
+.ov{list-style:none;margin:0;padding:0;background:var(--card);border:1px solid var(--line);border-radius:16px;box-shadow:var(--shadow);overflow:hidden}
 .ov li{--c:var(--tk);margin:0;border-top:1px solid var(--line)}
 .ov li:first-child{border-top:none}
 .ov li.fj{--c:var(--fj)}
 .ov li.os{--c:var(--os)}
-.ov a{display:grid;grid-template-columns:38px 1fr auto;column-gap:12px;align-items:center;padding:9px 14px;color:var(--text)}
+.ov a{display:grid;grid-template-columns:40px minmax(0,1fr) auto;column-gap:12px;align-items:center;padding:10px 14px;color:var(--text)}
 .ov a:hover{background:var(--soft)}
-.ov .d{grid-row:1/3;width:38px;height:38px;border-radius:10px;background:var(--c);color:#fff;font-weight:800;font-size:15px;display:grid;place-items:center}
+.ov .d{grid-row:1/3;width:40px;height:40px;border-radius:11px;background:var(--c);color:var(--on-c);font-weight:800;font-size:15px;display:grid;place-items:center}
 .ov .dt{font-size:12.5px;font-weight:700;color:var(--c)}
 .ov .sm{grid-column:2;font-size:14.5px;line-height:1.5}
 .ov .st{grid-column:3;grid-row:1/3;font-size:12.5px;color:var(--muted);white-space:nowrap}
 .ov li.today a{background:var(--soft)}
 .ov li.today .dt::after{content:" · 今天";color:var(--red)}
-.demo-jp{border-bottom:1px dashed currentColor}
-.demo-go{display:inline-block;padding:0 8px;border-radius:999px;background:var(--tk);color:#fff;font-size:12px;line-height:1.7}
+.demo-jp{display:inline-flex;align-items:center;gap:4px;padding:0 7px 0 3px;border:1px solid var(--line);border-radius:6px;background:var(--card);color:var(--text);font-size:12.5px;line-height:1.75;vertical-align:1px}
+.demo-go{display:inline-block;padding:0 9px;border-radius:999px;background:var(--tk);color:var(--on-c);font-size:12.5px;line-height:1.75}
 
 /* 预约 */
 .sales{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:8px;margin:0 0 12px}
-.sale{display:block;background:var(--card);border:1px solid var(--line);border-left:4px solid var(--red);border-radius:12px;padding:9px 14px;color:var(--text);box-shadow:var(--shadow)}
+.sale{display:block;background:var(--card);border:1px solid var(--line);border-left:4px solid var(--red);border-radius:12px;padding:10px 14px;color:var(--text);box-shadow:var(--shadow)}
 .sale span{display:block}
 .sale .cd{font-size:12.5px;font-weight:700;color:var(--red)}
 .sale .when{font-size:17px;font-weight:750;line-height:1.4;font-variant-numeric:tabular-nums}
@@ -108,10 +111,10 @@ section{margin:26px 0}
 .prog{display:flex;align-items:center;gap:10px;font-size:13.5px;color:var(--muted);margin:0 2px 6px}
 .bar{flex:1;height:6px;border-radius:99px;background:var(--line);overflow:hidden}
 .bar i{display:block;height:100%;width:0;background:var(--ok);transition:width .3s}
-.checklist{list-style:none;margin:0;padding:0;background:var(--card);border:1px solid var(--line);border-radius:14px;box-shadow:var(--shadow)}
-.checklist li{display:grid;grid-template-columns:22px 1fr;column-gap:10px;margin:0;padding:10px 14px;border-top:1px solid var(--line)}
+.checklist{list-style:none;margin:0;padding:0;background:var(--card);border:1px solid var(--line);border-radius:16px;box-shadow:var(--shadow)}
+.checklist li{display:grid;grid-template-columns:24px minmax(0,1fr);column-gap:10px;margin:0;padding:12px 14px;border-top:1px solid var(--line)}
 .checklist li:first-child{border-top:none}
-.checklist input{width:19px;height:19px;margin:4px 0 0;accent-color:var(--ok);cursor:pointer}
+.checklist input{width:22px;height:22px;margin:2px 0 0;accent-color:var(--ok);cursor:pointer}
 .checklist label{display:flex;flex-wrap:wrap;align-items:baseline;gap:2px 8px;cursor:pointer}
 .checklist .t{font-weight:650}
 .checklist .n{grid-column:2;margin:2px 0 0;font-size:14px;color:var(--muted)}
@@ -122,17 +125,17 @@ section{margin:26px 0}
 .badge.date{background:var(--date-bg);color:var(--date-tx)}
 
 /* 卡片、折叠 */
-.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 16px;margin:8px 0;box-shadow:var(--shadow)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:12px 16px;margin:8px 0;box-shadow:var(--shadow)}
 .card.must{border-top:3px solid var(--red)}
 .card > :first-child{margin-top:0}
 .card > :last-child{margin-bottom:0}
-details.fold{background:var(--card);border:1px solid var(--line);border-radius:12px;margin:8px 0;box-shadow:var(--shadow)}
-details.fold > summary{list-style:none;cursor:pointer;display:flex;align-items:center;flex-wrap:wrap;gap:2px 8px;padding:11px 40px 11px 16px;font-weight:650;position:relative}
+details.fold{background:var(--card);border:1px solid var(--line);border-radius:14px;margin:8px 0;box-shadow:var(--shadow)}
+details.fold > summary{list-style:none;cursor:pointer;display:flex;align-items:center;flex-wrap:wrap;gap:2px 8px;min-height:48px;padding:11px 40px 11px 16px;font-weight:650;position:relative}
 details.fold > summary::-webkit-details-marker{display:none}
 details.fold > summary::after{content:"";position:absolute;right:18px;top:50%;width:7px;height:7px;margin-top:-6px;border-right:2px solid var(--muted);border-bottom:2px solid var(--muted);transform:rotate(45deg);transition:transform .2s}
 details.fold[open] > summary::after{transform:rotate(-135deg);margin-top:-2px}
 details.fold > summary small{font-weight:400;font-size:13px;color:var(--muted)}
-details.fold > .in{padding:0 16px 12px;font-size:15px}
+details.fold > .in{padding:0 16px 14px;font-size:15px}
 details.fold > .in > :first-child{margin-top:0}
 details.fold > .in > :last-child{margin-bottom:0}
 
@@ -148,24 +151,47 @@ details.fold > .in > :last-child{margin-bottom:0}
 .bud-t{margin:12px 0 2px;font-size:13px;font-weight:700;color:var(--muted)}
 .bud-t:first-child{margin-top:0}
 
+/* 住宿 */
+.hotels{display:grid;gap:12px}
+.hotel{--c:var(--tk);--s:var(--tk-s);background:var(--card);border:1px solid var(--line);border-radius:18px;box-shadow:var(--shadow);overflow:hidden}
+.hotel.fj{--c:var(--fj);--s:var(--fj-s)}
+.hotel.os{--c:var(--os);--s:var(--os-s)}
+.hotel.tonight{border:2px solid var(--c)}
+.hotel-head{display:flex;align-items:center;gap:10px;padding:12px 16px;background:var(--s)}
+.hotel-head > div{flex:1;min-width:0}
+.hotel-city{display:block;font-size:16px;font-weight:750;line-height:1.45;color:var(--c)}
+.hotel.tonight .hotel-city::after{content:" · 今晚住这里";font-size:13px;color:var(--red)}
+.hotel-when{display:block;font-size:13px;font-weight:600;color:var(--muted)}
+.hk{flex:none;display:inline-flex;align-items:center;min-height:30px;padding:0 11px;border-radius:999px;background:var(--card);color:var(--muted);font-size:12.5px;font-weight:650;white-space:nowrap}
+.hk.todo{background:var(--now-bg);color:var(--now-tx)}
+.hk.ok{color:var(--ok)}
+.hotel-body{padding:14px 16px 16px}
+.hotel .pl{margin:0;padding:0;background:none}
+.hotel .pl-h b{font-size:17px}
+.hotel-do{margin:12px 0 0;padding:10px 0 0 1.2em;border-top:1px dashed var(--line);font-size:14.5px}
+.hotel-do li{margin:3px 0}
+
 /* 每日行程 */
-.day{--c:var(--tk);--s:var(--tk-s);background:var(--card);border:1px solid var(--line);border-radius:16px;margin:14px 0;box-shadow:var(--shadow);overflow:hidden}
+.day{--c:var(--tk);--s:var(--tk-s);background:var(--card);border:1px solid var(--line);border-radius:18px;margin:16px 0;box-shadow:var(--shadow);overflow:hidden}
 .day.fj{--c:var(--fj);--s:var(--fj-s)}
 .day.os{--c:var(--os);--s:var(--os-s)}
 .day.today{border:2px solid var(--c)}
-.day-head{display:flex;align-items:center;gap:12px;padding:12px 16px;background:var(--s)}
-.day-no{flex:none;width:44px;height:44px;border-radius:12px;background:var(--c);color:#fff;font-weight:800;font-size:17px;display:grid;place-items:center}
+.day-head{display:flex;align-items:center;gap:12px;padding:14px 16px;background:var(--s)}
+.day-no{flex:none;width:46px;height:46px;border-radius:13px;background:var(--c);color:var(--on-c);font-weight:800;font-size:17px;display:grid;place-items:center}
 .day-date{font-size:13px;font-weight:700;color:var(--c)}
 .day.today .day-date::after{content:" · 今天";color:var(--red)}
-.day-body{padding:10px 16px 14px}
-.keys{list-style:none;margin:2px 0 6px;padding:8px 12px;border-radius:10px;background:var(--soft);font-size:14.5px}
+.day-body{padding:14px 16px 16px}
+.keys{list-style:none;margin:0 0 16px;padding:10px 12px;border-radius:12px;background:var(--soft);font-size:14.5px}
 .keys li{display:flex;gap:8px;margin:3px 0}
 .keys i{flex:none;font-style:normal}
-.tl{list-style:none;margin:4px 0 0;padding:0}
-.tl > li{display:grid;grid-template-columns:88px 1fr;column-gap:12px;margin:0;padding:10px 0;border-top:1px dashed var(--line)}
-.tl > li:first-child{border-top:none}
-.tl time{font-weight:750;font-size:14px;line-height:1.7;color:var(--c);font-variant-numeric:tabular-nums}
-.tl .c{min-width:0}
+.tl{list-style:none;margin:0;padding:0}
+.tl > li{position:relative;margin:0;padding:0 0 18px 24px}
+.tl > li:last-child{padding-bottom:0}
+.tl > li::before{content:"";position:absolute;left:0;top:6px;width:12px;height:12px;border-radius:50%;border:3px solid var(--c);background:var(--card)}
+.tl > li::after{content:"";position:absolute;left:5px;top:20px;bottom:-8px;width:2px;border-radius:1px;background:var(--line)}
+.tl > li:last-child::after{display:none}
+.tl time{display:block;font-weight:750;font-size:14.5px;line-height:1.6;color:var(--c);font-variant-numeric:tabular-nums}
+.tl .c{min-width:0;margin-top:2px}
 .tl .c > :first-child{margin-top:0}
 .tl .c > :last-child{margin-bottom:0}
 .tl .c ul{padding-left:1.1em}
@@ -173,41 +199,49 @@ details.fold > .in > :last-child{margin-bottom:0}
 .more{font-size:13.5px;color:var(--muted)}
 
 /* 地点 */
-.pl{display:flex;align-items:flex-start;gap:10px;margin:8px 0}
-.pl-b{flex:1;min-width:0}
-.pl-h{display:flex;flex-wrap:wrap;align-items:baseline;gap:0 8px;margin:0}
-.pl-h b{font-size:15.5px}
-.jp{font:inherit;font-size:13.5px;line-height:1.5;color:var(--muted);background:none;border:0;border-bottom:1px dashed currentColor;border-radius:0;padding:0;cursor:pointer;text-align:left}
-.jp:hover{color:var(--c,var(--tk))}
-.pl-m{margin:2px 0 0;font-size:13.5px;line-height:1.6;color:var(--muted)}
-.go{flex:none;display:inline-flex;align-items:center;gap:3px;min-height:30px;padding:0 12px;border-radius:999px;background:var(--c,var(--tk));color:#fff;font-size:13px;font-weight:650;white-space:nowrap}
-.go::before{content:"➤";font-size:10px}
+.pl{display:grid;grid-template-columns:minmax(0,1fr) auto;column-gap:10px;align-items:start;margin:10px 0;padding:11px 12px 12px;border-radius:14px;background:var(--soft)}
+.pl-b{display:contents}
+.pl-h{margin:0}
+.pl-h b{display:block;font-size:15.5px;line-height:1.45}
+.pl .go{grid-column:2;grid-row:1}
+.jp{display:inline-flex;align-items:center;gap:6px;max-width:100%;margin:0;padding:5px 10px 5px 5px;border:1px solid var(--line);border-radius:9px;background:var(--card);color:var(--text);font:inherit;font-size:14px;line-height:1.4;text-align:left;vertical-align:middle;cursor:pointer}
+.pl-h .jp{margin-top:6px}
+.jp::before,.demo-jp::before{content:"あ";flex:none;display:inline-grid;place-items:center;width:20px;height:20px;border-radius:6px;background:var(--c,var(--tk));color:var(--on-c);font-size:11.5px;font-weight:700;line-height:1}
+.demo-jp::before{width:16px;height:16px;border-radius:4px;font-size:10px}
+.jp:hover{border-color:var(--c,var(--tk))}
+.pl-m{grid-column:1/-1;margin:9px 0 0;font-size:13.5px;line-height:1.55;color:var(--muted)}
+.pl-m .r{display:grid;grid-template-columns:1.6em minmax(0,1fr);margin-top:3px}
+.pl-m .r:first-child{margin-top:0}
+.pl-m .r > i{font-style:normal}
+.pl-m .loc{color:var(--text)}
+.go{flex:none;display:inline-flex;align-items:center;justify-content:center;gap:4px;min-height:36px;padding:0 14px;border-radius:999px;background:var(--c,var(--tk));color:var(--on-c);font-size:14px;font-weight:650;white-space:nowrap}
+.go::before{content:"➤";font-size:11px}
 .go:hover{filter:brightness(1.08)}
-.go.sm{min-height:24px;padding:0 9px;font-size:12px;margin:4px 4px 0 0}
 
 /* 提示 */
-.note,.tip{border-left:4px solid;border-radius:10px;padding:8px 12px;margin:10px 0 0;font-size:14.5px}
+.note,.tip{border-left:4px solid;border-radius:10px;padding:8px 12px;margin:12px 0 0;font-size:14.5px}
 .note{background:var(--warn);border-color:var(--warn-bd)}
 .tip{background:var(--tip);border-color:var(--tip-bd)}
 .note > :first-child,.tip > :first-child{margin-top:0}
 .note > :last-child,.tip > :last-child{margin-bottom:0}
 
 /* 交通 */
-.segs{background:var(--card);border:1px solid var(--line);border-radius:14px;box-shadow:var(--shadow);overflow:hidden}
-.seg{--c:var(--tk);padding:10px 16px;border-top:1px solid var(--line)}
+.segs{background:var(--card);border:1px solid var(--line);border-radius:16px;box-shadow:var(--shadow);overflow:hidden}
+.seg{--c:var(--tk);padding:12px 16px;border-top:1px solid var(--line)}
 .seg:first-child{border-top:none}
 .seg.fj{--c:var(--fj)}
 .seg.os{--c:var(--os)}
 .seg-h{display:flex;align-items:baseline;gap:10px;margin:0 0 2px}
 .seg-h span{flex:none;font-size:12.5px;font-weight:700;color:var(--c);font-variant-numeric:tabular-nums}
 .seg ul{margin:2px 0 0;padding-left:1.1em;font-size:14.5px}
+.seg li{margin:4px 0}
 .tag{display:inline-block;margin-left:4px;padding:0 7px;border-radius:999px;font-size:11.5px;font-weight:650;line-height:1.7;white-space:nowrap;vertical-align:1px}
 .tag.bk{background:var(--now-bg);color:var(--now-tx)}
 .tag.ic{background:var(--fj-s);color:var(--fj)}
 
 /* 卡店速查 */
-.idx{list-style:none;margin:0;padding:0;background:var(--card);border:1px solid var(--line);border-radius:14px;box-shadow:var(--shadow)}
-.idx li{display:flex;align-items:center;gap:10px;margin:0;padding:9px 14px;border-top:1px solid var(--line)}
+.idx{list-style:none;margin:0;padding:0;background:var(--card);border:1px solid var(--line);border-radius:16px;box-shadow:var(--shadow)}
+.idx li{display:flex;align-items:center;gap:10px;margin:0;padding:10px 14px;border-top:1px solid var(--line)}
 .idx li:first-child{border-top:none}
 .idx li > div{flex:1;min-width:0}
 .idx b{display:block}
@@ -216,13 +250,13 @@ details.fold > .in > :last-child{margin-bottom:0}
 
 /* 应急 */
 .tels{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:8px;margin:0 0 8px}
-.tel{display:block;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:8px 12px;color:var(--text);box-shadow:var(--shadow)}
+.tel{display:block;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 14px;color:var(--text);box-shadow:var(--shadow)}
 .tel b{display:block;font-size:17px;color:var(--red);font-variant-numeric:tabular-nums}
 .tel span{font-size:12.5px;color:var(--muted)}
-.lg{margin:10px 0}
-.lg > b{display:block;font-size:13px;color:var(--muted);margin:0 2px 4px}
+.lg{margin:12px 0}
+.lg > b{display:block;font-size:13px;color:var(--muted);margin:0 2px 6px}
 .links{display:flex;flex-wrap:wrap;gap:6px}
-.links a{font-size:13.5px;padding:3px 10px;border:1px solid var(--line);border-radius:999px;background:var(--card);color:var(--text)}
+.links a{display:inline-flex;align-items:center;min-height:34px;padding:0 12px;border:1px solid var(--line);border-radius:999px;background:var(--card);color:var(--text);font-size:14px}
 .links a:hover{border-color:var(--tk);color:var(--tk)}
 footer{color:var(--muted);font-size:13px;text-align:center;padding:8px 16px 40px}
 
@@ -237,28 +271,59 @@ footer{color:var(--muted);font-size:13px;text-align:center;padding:8px 16px 40px
 .show .ka{overflow-wrap:normal}
 .show .ka span{white-space:nowrap}
 .show-btns{display:flex;gap:8px}
-.show-btns > *{flex:1;display:block;padding:10px 0;border-radius:12px;border:1px solid #d0d5dd;background:#f2f4f7;color:#111;font:inherit;font-size:15px;font-weight:650;cursor:pointer;text-align:center}
+.show-btns > *{flex:1;display:block;padding:11px 0;border-radius:12px;border:1px solid #d0d5dd;background:#f2f4f7;color:#111;font:inherit;font-size:15px;font-weight:650;cursor:pointer;text-align:center}
 .show-btns #show-go{background:#2563eb;border-color:#2563eb;color:#fff}
 .show-btns #show-go[hidden]{display:none}
 .toast{position:fixed;left:50%;bottom:28px;z-index:60;transform:translateX(-50%);width:max-content;max-width:calc(100vw - 32px);text-align:center;padding:8px 16px;border-radius:999px;background:#111;color:#fff;font-size:14px;opacity:0;pointer-events:none;transition:opacity .2s}
 .toast.on{opacity:1}
 
+/* 时间线分主次 */
+.day-head h3{font-size:18px}
+.tl .lead{font-size:15.5px;line-height:1.5}
+.tl .more{margin:2px 0 0;font-size:14px;line-height:1.6}
+.tl .c > p:not([class]),.tl .c > ul:not([class]){font-size:14px;line-height:1.6;color:var(--muted)}
+.tl .more b,.tl .c > p:not([class]) b,.tl .c > ul:not([class]) b{color:var(--text)}
+.tl > li.mv{display:grid;grid-template-columns:auto minmax(0,1fr);column-gap:8px;align-items:baseline}
+.tl > li.mv > .c{display:contents}
+.tl > li.mv > .c > *{grid-column:1/-1}
+.tl > li.mv > .c > .lead{grid-column:2;font-size:15px;font-weight:650}
+.tl > li.mv time{font-size:13.5px;color:var(--muted)}
+.tl > li.mv::before{content:attr(data-i);left:-3px;top:2px;width:18px;height:20px;border:0;border-radius:0;background:var(--card);font-size:12.5px;line-height:20px;text-align:center}
+
+/* 常用日语 */
+.phr{list-style:none;margin:0;padding:0;background:var(--card);border:1px solid var(--line);border-radius:16px;box-shadow:var(--shadow);overflow:hidden}
+.phr li{margin:0;border-top:1px solid var(--line)}
+.phr li:first-child{border-top:none}
+.phr .jp{display:grid;grid-template-columns:auto minmax(0,1fr);column-gap:10px;align-items:center;width:100%;padding:10px 14px;border:0;border-radius:0;background:none}
+.phr .jp::before{grid-row:1/3}
+.phr .jp b{grid-column:2;font-size:15px;line-height:1.45}
+.phr .jp span{grid-column:2;font-size:13.5px;line-height:1.45;color:var(--muted)}
+.phr .jp:active{background:var(--soft)}
+#ja .tip p{margin:3px 0}
+.hotel-do .say{margin:2px 0 0 4px;padding:2px 9px 2px 3px;font-size:13px}
+@media print{.hotel-do .say{display:none}}
+
 @media (max-width:520px){
   body{font-size:15px}
-  .hero h1{font-size:21px}
-  .tl > li{grid-template-columns:1fr;row-gap:1px}
-  .card,.day-body{padding-left:14px;padding-right:14px}
-  .day-head{padding:11px 14px}
+  .wrap{padding:0 12px}
+  .toc .wrap{padding:8px 12px}
+  .hero h1{font-size:22px}
+  .card,.day-body,.hotel-body{padding-left:14px;padding-right:14px}
+  .day-head,.hotel-head{padding-left:14px;padding-right:14px}
   .seg{padding-left:14px;padding-right:14px}
+  .pl{padding-left:11px;padding-right:11px}
 }
 @media print{
-  .toc,.go,.status,.show,.toast,.prog,.hint{display:none!important}
+  .toc,.go,.status,.show,.toast,.prog,.hint,.hk{display:none!important}
   body{background:#fff;color:#000}
   .hero{background:none;color:#000;padding:0 0 6px}
   .route .stop{border:1px solid #999}
-  .card,.day,.checklist,.segs,.sale,details.fold,.ov,.idx,.tel{box-shadow:none}
-  .tl > li,.pl,.note,.tip,.ov li,.seg,.idx li{break-inside:avoid}
-  .jp{border:0}
+  .card,.day,.checklist,.segs,.sale,details.fold,.ov,.idx,.tel,.hotel{box-shadow:none}
+  .tl > li,.pl,.note,.tip,.ov li,.seg,.idx li,.hotel{break-inside:avoid}
+  .pl{border:1px solid #ddd}
+  .hotel .pl{border:0}
+  .jp{padding:0;border:0;background:none}
+  .jp::before{display:none}
   a{color:#000}
 }
 </style>
@@ -272,9 +337,9 @@ footer{color:var(--muted);font-size:13px;text-align:center;padding:8px 16px 40px
     <p class="sub">常规观光＋富士山拍摄＋滑雪＋宝可梦卡牌探店 · 开口程：上海→羽田｜关西→上海</p>
     <div class="route">
       <span class="stop">上海</span><span class="arr">✈</span>
-      <span class="stop tk">新宿 <small>2晚</small></span><span class="arr">→</span>
-      <span class="stop fj">河口湖 <small>2晚</small></span><span class="arr">→</span>
-      <span class="stop os">大阪 <small>2晚</small></span><span class="arr">✈</span>
+      <a class="stop tk" href="#stay-tk">新宿 <small>2晚</small></a><span class="arr">→</span>
+      <a class="stop fj" href="#stay-fj">河口湖 <small>2晚</small></a><span class="arr">→</span>
+      <a class="stop os" href="#stay-os">大阪 <small>2晚</small></a><span class="arr">✈</span>
       <span class="stop">上海</span>
     </div>
     <div class="hero-foot">
@@ -289,6 +354,7 @@ footer{color:var(--muted);font-size:13px;text-align:center;padding:8px 16px 40px
     <a href="#overview">一览</a>
     <a href="#booking">预约</a>
     <a href="#prep">出发前</a>
+    <a href="#stay">住宿</a>
     <a class="tk" href="#d1">D1</a>
     <a class="tk" href="#d2">D2</a>
     <a class="fj" href="#d3">D3</a>
@@ -298,6 +364,7 @@ footer{color:var(--muted);font-size:13px;text-align:center;padding:8px 16px 40px
     <a class="os" href="#d7">D7</a>
     <a href="#transport">交通</a>
     <a href="#shops">卡店</a>
+    <a href="#ja">日语</a>
     <a href="#sos">应急</a>
   </div>
 </nav>
@@ -336,16 +403,16 @@ footer{color:var(--muted);font-size:13px;text-align:center;padding:8px 16px 40px
     <div class="prog"><span id="ck-text"></span><div class="bar"><i id="ck-bar"></i></div></div>
     <ul class="checklist">
       <li><input type="checkbox" id="b1"><label for="b1"><span class="t">机票、电子签证、旅行险、Visit Japan Web</span><span class="badge now">现在</span></label><p class="n">Visit Japan Web 提前填好入境和海关信息，生成二维码：<a href="https://www.vjw.digital.go.jp/" target="_blank" rel="noopener">vjw.digital.go.jp</a></p></li>
-      <li><input type="checkbox" id="b11"><label for="b11"><span class="t">新宿 Kadoya Hotel（12/26、12/27 两晚）</span><span class="badge now">现在</span></label><p class="n">订不含餐（素泊まり）的双床房（ツイン），11/30 查两晚一间约 ¥63,500；JR 新宿站西口步行 3 分，见 <a href="#d1">D1</a></p></li>
-      <li><input type="checkbox" id="b3"><label for="b3"><span class="t">河口湖 秀峰阁湖月（12/28、12/29 两晚）</span><span class="badge now">现在</span></label><p class="n">订富士山景和室（富士山＋河口湖側）的一泊二食，含晚餐和早餐（当地餐馆关门早，年末还有店休息）；11/30 查每晚一间 ¥57,200，见 <a href="#d3">D3</a></p></li>
-      <li><input type="checkbox" id="b4"><label for="b4"><span class="t">大阪 APA 酒店〈难波站前塔〉（12/30、12/31 两晚）</span><span class="badge now">现在</span></label><p class="n">订素泊まり的「スタンダードルーム（2名利用）」：11㎡、一张大床；11/30 查两晚一间约 ¥44,300。宅急便的箱子寄到这里，见 <a href="#d5">D5</a></p></li>
+      <li><input type="checkbox" id="b11"><label for="b11"><span class="t">新宿 Kadoya Hotel（12/26、12/27 两晚）</span><span class="badge now">现在</span></label><p class="n">订不含餐（素泊まり）的双床房（ツイン），11/30 查两晚一间约 ¥63,500；JR 新宿站西口步行 3 分，见 <a href="#stay-tk">住宿</a></p></li>
+      <li><input type="checkbox" id="b3"><label for="b3"><span class="t">河口湖 秀峰阁湖月（12/28、12/29 两晚）</span><span class="badge now">现在</span></label><p class="n">订富士山景和室（富士山＋河口湖側）的一泊二食，含晚餐和早餐（当地餐馆关门早，年末还有店休息）；11/30 查每晚一间 ¥57,200，见 <a href="#stay-fj">住宿</a></p></li>
+      <li><input type="checkbox" id="b4"><label for="b4"><span class="t">大阪 APA 酒店〈难波站前塔〉（12/30、12/31 两晚）</span><span class="badge now">现在</span></label><p class="n">订素泊まり的「スタンダードルーム（2名利用）」：11㎡、一张大床；11/30 查两晚一间约 ¥44,300。宅急便的箱子寄到这里，见 <a href="#stay-os">住宿</a></p></li>
       <li><input type="checkbox" id="b2"><label for="b2"><span class="t">USJ 1 日券＋Express 4（12/31）</span><span class="badge now">已开售，越早越好</span></label><p class="n">1 日券（Studio Pass）12/31 玩到 17:00。Express 买含「超级任天堂世界区域入场确约」的「4」，热门日子会卖光，见 <a href="#d6">D6</a></p></li>
       <li><input type="checkbox" id="b5"><label for="b5"><span class="t">富士回游 3号（12/28 新宿 7:30 → 河口湖）</span><span class="badge date" data-t="2026-11-28T10:00:00+09:00">11/28 10:00 开售</span></label><p class="n">在 <a href="https://www.eki-net.com/" target="_blank" rel="noopener">えきねっと</a> 订，网上无票 ¥4,100，全车指定</p></li>
       <li><input type="checkbox" id="b6"><label for="b6"><span class="t">新干线 Nozomi 29 号（12/30 东京 11:30 → 新大阪 14:00）</span><span class="badge date" data-t="2026-11-30T10:00:00+09:00">11/30 10:00 开售</span></label><p class="n">在 <a href="https://smart-ex.jp/" target="_blank" rel="noopener">SmartEX</a> 订，指定席 ¥14,920。不从新宿发车；12/25–1/5 全车指定</p></li>
       <li><input type="checkbox" id="b7"><label for="b7"><span class="t">河口湖站 → 东京站 高速巴士（12/30 8:30 发车）</span><span class="badge now">尽早</span></label><p class="n">在 <a href="https://www.highwaybus.com/" target="_blank" rel="noopener">highwaybus.com</a> 订，网上付款 ¥2,250，10:27 到东京站日本桥口</p></li>
       <li><input type="checkbox" id="b12"><label for="b12"><span class="t">富士天滑雪接驳巴士（12/29 河口湖站 11:15 发车）</span><span class="badge date" data-t="2026-12-01T00:00:00+09:00">12/1 起可订</span></label><p class="n">在 <a href="https://fujikanko-travel.rezio.shop/ja-JP/product/FK42401" target="_blank" rel="noopener">富士観光トラベル</a> 订，往返 ¥4,400（4 岁起同价，不卖单程），只能刷信用卡预付，当天 8:30 截止；回程班次当天报到时再选。取消：前 2 天扣 20%、前 1 天扣 50%、当天全扣</p></li>
       <li><input type="checkbox" id="b8"><label for="b8"><span class="t">涩谷SKY 12/27 日落档（15:40 入场）</span><span class="badge date" data-t="2026-12-13T00:00:00+09:00">12/13 0:00 开售</span></label><p class="n">开售当天就可能卖光。15:00 后入场网购 ¥3,400，到前一天都能免费取消；没抢到就在前一天和当天刷退票。11/19 起海外游客要在专门的购票页买票，入场出示护照</p></li>
-      <li><input type="checkbox" id="b9"><label for="b9"><span class="t">日本 eSIM</span><span class="badge">出发前</span></label><p class="n">选 Docomo 等网络，东京、河口湖、大阪全覆盖</p></li>
+      <li><input type="checkbox" id="b9"><label for="b9"><span class="t">日本上网卡（实体卡）</span><span class="badge">12/20 前下单</span></label><p class="n">国内手机卡出境漫游，流量走国内网络，打不开 Google 地图，页面上的导航按钮全靠这张卡。国行手机大多不支持 eSIM，所以买实体卡：淘宝搜「日本 流量卡 Docomo 7天」，东京、河口湖、大阪全覆盖。落地后插进手机的第二个卡位，「移动数据」切到这张卡；国内卡留着收验证码。</p></li>
           </ul>
     <p class="hint">勾选状态保存在这台设备的浏览器里，勾完的项目会自动收起说明。</p>
   </section>
@@ -388,7 +455,7 @@ footer{color:var(--muted);font-size:13px;text-align:center;padding:8px 16px 40px
         <p class="bud-t">国内支付（人均）</p>
         <ul class="bud">
           <li><span>机票</span><b>1,400–5,500 元</b><small>上海 → 羽田、关西 → 上海，经济舱；今冬中日航班约减一半，票价波动大</small></li>
-          <li><span>旅行险、eSIM</span><b>150–400 元</b></li>
+          <li><span>旅行险、上网卡</span><b>150–400 元</b></li>
           <li class="sum"><span>合计</span><b>约 1.1–1.6 万元</b><small>不含买卡和购物</small></li>
         </ul>
         <p class="more">按 11/30 的价格和中行汇率（100 日元 ≈ 4.18 元）估算。年末酒店和 USJ Express 越晚订越贵，越早订越好。</p>
@@ -419,7 +486,7 @@ footer{color:var(--muted);font-size:13px;text-align:center;padding:8px 16px 40px
         <li>卡牌保留每一张小票；整盒整箱或大量同款，可能被认定为非自用。</li>
       </ul></div>
     </details>
-    <details class="fold">
+    <details class="fold" id="ship">
       <summary>📦 大行李寄到大阪 <small>12/27 早上出门前交给新宿酒店前台</small></summary>
       <div class="in"><ul>
         <li>12/26 晚上收好箱子，河口湖两晚的换洗衣物和滑雪手套、帽子装进小包；12/27 早上交给前台办宅急便，一般当天就会被收走。关东到关西通常隔天到，年末物流量大，这样留足 3 天。河口湖两晚和坐新干线都只背小包。</li>
@@ -433,6 +500,72 @@ footer{color:var(--muted);font-size:13px;text-align:center;padding:8px 16px 40px
         <li>转换头：日本是两孔扁插、100V，国内两脚扁插可以直接用，三脚插头要转换。</li>
       </ul></div>
     </details>
+    <details class="fold">
+      <summary>🙇 日本的规矩</summary>
+      <div class="in"><ul>
+        <li><b>垃圾</b>：路上几乎没有垃圾桶，随身带个袋子，回酒店或在便利店扔。</li>
+        <li><b>抽烟</b>：东京、大阪街头基本都禁烟，只在标着「喫煙所」的地方抽。</li>
+        <li><b>泡温泉</b>：先在洗身区冲干净再下池，不穿泳衣，小毛巾别放进池子。和室进门脱鞋，榻榻米上不穿拖鞋。</li>
+        <li><b>扶梯</b>：东京靠左站，大阪靠右站。</li>
+        <li><b>电车里</b>不打电话、小声说话；吃饭购物都不用给小费。</li>
+      </ul></div>
+    </details>
+  </section>
+
+  <!-- 住宿 -->
+  <section id="stay">
+    <h2>住宿</h2>
+    <div class="hotels">
+      <article class="hotel tk" id="stay-tk">
+        <div class="hotel-head">
+          <div><span class="hotel-city">东京 · 新宿</span><span class="hotel-when">12/26–12/28 · 住 2 晚</span></div>
+          <a class="hk todo" href="#booking" data-ck="b11">待预订 →</a>
+        </div>
+        <div class="hotel-body">
+          <div class="pl"><div class="pl-b">
+            <p class="pl-h"><b>Kadoya Hotel</b><button type="button" class="jp" data-addr="〒160-0023 東京都新宿区&#8203;西新宿1-23-1">かどやホテル</button></p>
+            <p class="pl-m"><span class="r loc"><i>🚉</i><span>JR 新宿站西口步行约 3 分</span></span><span class="r"><i>🕒</i><span>15:00 入住、11:00 退房</span></span><span class="r"><i>☎</i><span><a href="tel:+81-3-3346-2561">03-3346-2561</a></span></span><span class="r"><i>🛏️</i><span>不含餐（素泊まり）的双床房（ツイン），两晚一间约 ¥63,500（11/30 价）</span></span></p>
+          </div><a class="go" href="https://www.google.com/maps/dir/?api=1&amp;travelmode=transit&amp;destination=かどやホテル+西新宿" target="_blank" rel="noopener">导航</a></div>
+          <ul class="hotel-do">
+            <li>12/27 早上出门前把大行李交给前台办宅急便，寄到大阪 APA（<a href="#ship">怎么寄</a>）<button type="button" class="jp say" data-name="この&#8203;スーツケースを、&#8203;宅急便で&#8203;大阪の&#8203;ホテルへ&#8203;送りたいです。">给前台看</button></li>
+            <li>12/28 坐 7:30 的富士回游 3 号，从酒店走去新宿站站台也近</li>
+          </ul>
+        </div>
+      </article>
+      <article class="hotel fj" id="stay-fj">
+        <div class="hotel-head">
+          <div><span class="hotel-city">河口湖</span><span class="hotel-when">12/28–12/30 · 住 2 晚</span></div>
+          <a class="hk todo" href="#booking" data-ck="b3">待预订 →</a>
+        </div>
+        <div class="hotel-body">
+          <div class="pl"><div class="pl-b">
+            <p class="pl-h"><b>秀峰阁湖月</b><button type="button" class="jp" data-addr="〒401-0304 山梨県南都留郡&#8203;富士河口湖町河口2312">秀峰閣湖月</button></p>
+            <p class="pl-m"><span class="r loc"><i>🚏</i><span>红线「久保田一竹美術館」站下车即到，河口湖站坐红线约 21 分</span></span><span class="r"><i>🕒</i><span>15:00 入住、10:00 退房</span></span><span class="r"><i>☎</i><span><a href="tel:+81-555-76-8888">0555-76-8888</a></span></span><span class="r"><i>🛏️</i><span>富士山景和室（富士山＋河口湖側）一泊二食，含晚餐和早餐，每晚一间 ¥57,200（11/30 价）</span></span></p>
+          </div><a class="go" href="https://www.google.com/maps/dir/?api=1&amp;travelmode=transit&amp;destination=秀峰閣湖月" target="_blank" rel="noopener">导航</a></div>
+          <ul class="hotel-do">
+            <li>12/28 上午 10:06 到，先把背包寄存在前台（15:00 后才能入住）<button type="button" class="jp say" data-name="荷物を&#8203;預かって&#8203;いただけますか？&#8203;夕方に&#8203;チェックインします。">给前台看</button></li>
+            <li>两晚的晚餐都在房间吃，<b>19:00 前回到酒店</b></li>
+            <li>入住时请前台约好：早餐最早一档（7:00）；去河口湖站的出租车 12/29 7:40、12/30 7:50（约 10 分，¥2,000–2,600）<button type="button" class="jp say" data-name="朝食は&#8203;一番早い時間で&#8203;お願いします。&#8203;河口湖駅までの&#8203;タクシーを、&#8203;29日は&#8203;朝7時40分、&#8203;30日は&#8203;朝7時50分に&#8203;予約して&#8203;いただけますか？">给前台看</button></li>
+          </ul>
+        </div>
+      </article>
+      <article class="hotel os" id="stay-os">
+        <div class="hotel-head">
+          <div><span class="hotel-city">大阪 · 难波</span><span class="hotel-when">12/30–1/1 · 住 2 晚</span></div>
+          <a class="hk todo" href="#booking" data-ck="b4">待预订 →</a>
+        </div>
+        <div class="hotel-body">
+          <div class="pl"><div class="pl-b">
+            <p class="pl-h"><b>APA 酒店〈难波站前塔〉</b><button type="button" class="jp" data-addr="〒556-0017 大阪府大阪市浪速区&#8203;湊町1-2-13">アパホテル＆リゾート&#8203;〈大阪なんば&#8203;駅前タワー〉</button></p>
+            <p class="pl-m"><span class="r loc"><i>🚉</i><span>地铁なんば站 30 号出口步行约 2 分</span></span><span class="r"><i>🕒</i><span>15:00 入住、10:00 退房</span></span><span class="r"><i>☎</i><span><a href="tel:+81-570-010-711">0570-010-711</a>（0570 号码，境外手机号可能打不通）</span></span><span class="r"><i>🛏️</i><span>不含餐（素泊まり）的「スタンダードルーム（2名利用）」，11㎡、一张大床，两晚一间约 ¥44,300（11/30 价）</span></span></p>
+          </div><a class="go" href="https://www.google.com/maps/dir/?api=1&amp;travelmode=transit&amp;destination=アパホテル＆リゾート大阪なんば駅前タワー" target="_blank" rel="noopener">导航</a></div>
+          <ul class="hotel-do">
+            <li>12/30 入住时在前台确认宅急便寄来的箱子到了<button type="button" class="jp say" data-name="宅急便で&#8203;送った&#8203;スーツケースは&#8203;届いていますか？">给前台看</button></li>
+            <li>1/1 退房后箱子寄存在前台，10:30 回来取，走约 10 分到南海なんば站坐空港急行<button type="button" class="jp say" data-name="荷物を&#8203;預かって&#8203;いただけますか？&#8203;10時半に&#8203;取りに来ます。">给前台看</button></li>
+          </ul>
+        </div>
+      </article>
+    </div>
   </section>
 
   <!-- 每日行程 -->
@@ -446,40 +579,40 @@ footer{color:var(--muted);font-size:13px;text-align:center;padding:8px 16px 40px
       </header>
       <div class="day-body">
         <ul class="keys">
-          <li><i>🏨</i><span>Kadoya Hotel：JR 新宿站西口步行 3 分，连住两晚，12/28 早上走去站台也近</span></li>
+          <li><i>🏨</i><span><a href="#stay-tk">Kadoya Hotel</a>：JR 新宿站西口步行 3 分，连住两晚，12/28 早上走去站台也近</span></li>
           <li><i>🎫</i><span>入境出示 Visit Japan Web 二维码；12/28 坐早班车，取票方式提前确认好</span></li>
           <li><i>⏰</i><span>都厅南展望室 21:30 停止入场</span></li>
         </ul>
         <ol class="tl">
-          <li><time>上午</time><div class="c">上海 → 羽田，飞行约 2.5–3 小时</div></li>
-          <li><time>下午</time><div class="c">入境 → 取行李 → 在 T3 车站买 Welcome Suica → 京急到品川换 JR 山手线到新宿，约 1 小时，IC 约 ¥580（见<a href="#transport">交通</a>）</div></li>
+          <li class="mv" data-i="✈️"><time>上午</time><div class="c"><p class="lead">上海 → 羽田</p><p class="more">飞行约 2.5–3 小时</p></div></li>
+          <li class="mv" data-i="🚃"><time>下午</time><div class="c"><p class="lead">羽田机场 → 新宿</p><p class="more">入境 → 取行李 → 在 T3 车站买 Welcome Suica → 京急到品川换 JR 山手线到新宿，约 1 小时，IC 约 ¥580（见<a href="#transport">交通</a>）</p></div></li>
           <li><time>15:30</time><div class="c">
             <div class="pl"><div class="pl-b">
               <p class="pl-h"><b>入住 Kadoya Hotel</b><button type="button" class="jp" data-addr="東京都新宿区&#8203;西新宿1-23-1">かどやホテル</button></p>
-              <p class="pl-m">🚉 JR 新宿站西口步行约 3 分 · 🕒 15:00 入住、11:00 退房</p>
+              <p class="pl-m"><span class="r loc"><i>🚉</i><span>JR 新宿站西口步行约 3 分</span></span><span class="r"><i>🕒</i><span>15:00 入住、11:00 退房</span></span></p>
             </div><a class="go" href="https://www.google.com/maps/dir/?api=1&amp;travelmode=transit&amp;destination=かどやホテル+西新宿" target="_blank" rel="noopener">导航</a></div>
           </div></li>
           <li><time>17:30–19:00</time><div class="c">
             <p class="lead">新宿卡店</p>
             <div class="pl"><div class="pl-b">
               <p class="pl-h"><b>MINT 新宿店</b><button type="button" class="jp" data-name="MINT 新宿店" data-addr="東京都新宿区新宿3-1-26 新宿マルイ アネックス 7F">新宿マルイ アネックス 7F</button></p>
-              <p class="pl-m">🕘 11:00–20:00 · 老卡、评级卡、画师卡、适合送签的裸卡</p>
+              <p class="pl-m"><span class="r"><i>🕘</i><span>11:00–20:00</span></span><span class="r"><i>🃏</i><span>老卡、评级卡、画师卡、适合送签的裸卡</span></span></p>
             </div><a class="go" href="https://www.google.com/maps/dir/?api=1&amp;travelmode=transit&amp;destination=MINT+新宿店" target="_blank" rel="noopener">导航</a></div>
             <div class="pl"><div class="pl-b">
               <p class="pl-h"><b>友都八喜 新宿西口本店</b><button type="button" class="jp" data-addr="東京都新宿区西新宿1-11-1">ヨドバシカメラ 新宿西口本店</button></p>
-              <p class="pl-m">🚉 JR 新宿站西口步行约 3 分 · 补充包、卡盒、卡套；热门新弹常要抽签或限购，单卡去专门店</p>
+              <p class="pl-m"><span class="r loc"><i>🚉</i><span>JR 新宿站西口步行约 3 分</span></span><span class="r"><i>🃏</i><span>补充包、卡盒、卡套；热门新弹常要抽签或限购，单卡去专门店</span></span></p>
             </div><a class="go" href="https://www.google.com/maps/dir/?api=1&amp;travelmode=transit&amp;destination=ヨドバシカメラ+新宿西口本店" target="_blank" rel="noopener">导航</a></div>
           </div></li>
           <li><time>19:00</time><div class="c">
             <div class="pl"><div class="pl-b">
               <p class="pl-h"><b>晚餐：回忆横丁 第二宝来家</b><button type="button" class="jp" data-addr="東京都新宿区&#8203;西新宿1-2-5">思い出横丁 第二宝来家</button></p>
-              <p class="pl-m">🚉 JR 新宿站西口出来就到 · 🕘 周六 14:30–23:00（22:30 最后点餐）· 💴 炭火烤杂碎串（もつ焼），店家配 5 串 ¥880；只收现金或 PayPay</p>
+              <p class="pl-m"><span class="r loc"><i>🚉</i><span>JR 新宿站西口出来就到</span></span><span class="r"><i>🕘</i><span>周六 14:30–23:00（22:30 最后点餐）</span></span><span class="r"><i>💴</i><span>炭火烤杂碎串（もつ焼），店家配 5 串 ¥880；只收现金或 PayPay</span></span></p>
             </div><a class="go" href="https://www.google.com/maps/dir/?api=1&amp;travelmode=transit&amp;destination=第二宝来家+思い出横丁" target="_blank" rel="noopener">导航</a></div>
           </div></li>
           <li><time>20:40</time><div class="c">
             <div class="pl"><div class="pl-b">
               <p class="pl-h"><b>东京都厅 南展望室</b><button type="button" class="jp" data-addr="東京都新宿区西新宿2-8-1">東京都庁 第一本庁舎 南展望室</button></p>
-              <p class="pl-m">🚉 都营大江户线都庁前站直达；JR 新宿站西口步行约 10 分 · 🕘 至 22:00（21:30 停止入场）· 免费</p>
+              <p class="pl-m"><span class="r loc"><i>🚉</i><span>都营大江户线都庁前站直达；JR 新宿站西口步行约 10 分</span></span><span class="r"><i>🕘</i><span>至 22:00（21:30 停止入场）</span></span><span class="r"><i>💴</i><span>免费</span></span></p>
             </div><a class="go" href="https://www.google.com/maps/dir/?api=1&amp;travelmode=transit&amp;destination=東京都庁+南展望室" target="_blank" rel="noopener">导航</a></div>
             <p>夜景好，人比东京塔、晴空塔少；入口有安检。北展望室 17:30 就关门。</p>
           </div></li>
@@ -495,48 +628,48 @@ footer{color:var(--muted);font-size:13px;text-align:center;padding:8px 16px 40px
       </header>
       <div class="day-body">
         <ul class="keys">
-          <li><i>🏨</i><span>还住 Kadoya Hotel</span></li>
+          <li><i>🏨</i><span>还住 <a href="#stay-tk">Kadoya Hotel</a></span></li>
           <li><i>🎫</i><span>涩谷SKY 15:40 档，带护照</span></li>
           <li><i>📦</i><span>出门前把大行李交给酒店前台，宅急便寄到大阪（见<a href="#prep">出发前</a>）；晚上早点睡，明早 7:30 的车</span></li>
           <li><i>💴</i><span>热门卡尽量用现金结算</span></li>
         </ul>
         <ol class="tl">
-          <li><time>09:30</time><div class="c">新宿 → 秋叶原：JR 中央·总武线（黄色）直达，约 20 分</div></li>
+          <li class="mv" data-i="🚃"><time>09:30</time><div class="c"><p class="lead">新宿 → 秋叶原</p><p class="more">JR 中央·总武线（黄色）直达，约 20 分</p></div></li>
           <li><time>10:00–13:30</time><div class="c">
             <p class="lead">秋叶原卡店（按开门时间排）</p>
             <div class="pl"><div class="pl-b">
               <p class="pl-h"><b>10:00 晴れる屋2 秋叶原塔</b><button type="button" class="jp" data-addr="東京都千代田区外神田1-2-13 石丸3号館ビル">晴れる屋2 秋葉原タワー店</button></p>
-              <p class="pl-m">🚉 JR 秋叶原站电气街口步行约 3 分 · 🕘 10:00–22:00，全年无休 · B1–6F 整栋宝可梦卡，单卡、补充包、评级卡都全</p>
+              <p class="pl-m"><span class="r loc"><i>🚉</i><span>JR 秋叶原站电气街口步行约 3 分</span></span><span class="r"><i>🕘</i><span>10:00–22:00，全年无休</span></span><span class="r"><i>🃏</i><span>B1–6F 整栋宝可梦卡，单卡、补充包、评级卡都全</span></span></p>
             </div><a class="go" href="https://www.google.com/maps/dir/?api=1&amp;travelmode=transit&amp;destination=東京都千代田区外神田1-2-13" target="_blank" rel="noopener">导航</a></div>
             <div class="pl"><div class="pl-b">
               <p class="pl-h"><b>10:00 Card Labo 秋叶原本店</b><button type="button" class="jp" data-addr="東京都千代田区外神田1-15-16 秋葉原ラジオ会館 9F">カードラボ 秋葉原ラジオ会館本店</button></p>
-              <p class="pl-m">🚉 电气街口出站即到，ラジオ会館 9F · 🕘 10:00–20:00（年末可能临时调整）</p>
+              <p class="pl-m"><span class="r loc"><i>🚉</i><span>电气街口出站即到，ラジオ会館 9F</span></span><span class="r"><i>🕘</i><span>10:00–20:00（年末可能临时调整）</span></span></p>
             </div><a class="go" href="https://www.google.com/maps/dir/?api=1&amp;travelmode=transit&amp;destination=カードラボ+秋葉原ラジオ会館本店" target="_blank" rel="noopener">导航</a></div>
             <div class="pl"><div class="pl-b">
               <p class="pl-h"><b>11:30 午饭：九州 Jangara 拉面 秋叶原本店</b><button type="button" class="jp" data-addr="東京都千代田区&#8203;外神田3-11-6">九州じゃんがら 秋葉原本店</button></p>
-              <p class="pl-m">🚉 JR 秋叶原站电气街口步行约 6 分，吃完走 1 分到 Mandarake Complex · 🕘 11:00–22:00，全年无休 · 💴 招牌「九州じゃんがら」约 ¥900，有中文菜单，能刷 IC、支付宝、微信</p>
+              <p class="pl-m"><span class="r loc"><i>🚉</i><span>JR 秋叶原站电气街口步行约 6 分，吃完走 1 分到 Mandarake Complex</span></span><span class="r"><i>🕘</i><span>11:00–22:00，全年无休</span></span><span class="r"><i>💴</i><span>招牌「九州じゃんがら」约 ¥900，有中文菜单，能刷 IC、支付宝、微信</span></span></p>
             </div><a class="go" href="https://www.google.com/maps/dir/?api=1&amp;travelmode=transit&amp;destination=九州じゃんがら+秋葉原本店" target="_blank" rel="noopener">导航</a></div>
             <div class="pl"><div class="pl-b">
               <p class="pl-h"><b>12:00 Mandarake Complex</b><button type="button" class="jp" data-addr="東京都千代田区外神田3-11-12">まんだらけ コンプレックス</button></p>
-              <p class="pl-m">🚉 电气街口步行约 4 分 · 🕘 12:00–20:00 · 多层楼，老卡、中古卡、绝版卡的宝藏店，人多慢慢翻</p>
+              <p class="pl-m"><span class="r loc"><i>🚉</i><span>电气街口步行约 4 分</span></span><span class="r"><i>🕘</i><span>12:00–20:00</span></span><span class="r"><i>🃏</i><span>多层楼，老卡、中古卡、绝版卡的宝藏店，人多慢慢翻</span></span></p>
             </div><a class="go" href="https://www.google.com/maps/dir/?api=1&amp;travelmode=transit&amp;destination=まんだらけコンプレックス" target="_blank" rel="noopener">导航</a></div>
             <div class="pl"><div class="pl-b">
               <p class="pl-h"><b>13:00 Card Kingdom 秋叶原2号店</b><button type="button" class="jp" data-addr="東京都千代田区外神田1-14-3 秋葉原電波会館 1F">カードキングダム 秋葉原2号店</button></p>
-              <p class="pl-m">秋葉原電波会館 1F · 🕘 13:00–21:00 · 日版卡价格相对柔和</p>
+              <p class="pl-m"><span class="r loc"><i>📍</i><span>秋葉原電波会館 1F</span></span><span class="r"><i>🕘</i><span>13:00–21:00</span></span><span class="r"><i>💴</i><span>日版卡价格相对柔和</span></span></p>
             </div><a class="go" href="https://www.google.com/maps/dir/?api=1&amp;travelmode=transit&amp;destination=東京都千代田区外神田1-14-3" target="_blank" rel="noopener">导航</a></div>
           </div></li>
-          <li><time>13:30</time><div class="c">秋叶原 → 原宿：JR 总武线（黄色）到代々木换山手线，约 25 分</div></li>
+          <li class="mv" data-i="🚃"><time>13:30</time><div class="c"><p class="lead">秋叶原 → 原宿</p><p class="more">JR 总武线（黄色）到代々木换山手线，约 25 分</p></div></li>
           <li><time>14:00–15:00</time><div class="c">
             <div class="pl"><div class="pl-b">
               <p class="pl-h"><b>原宿 竹下通 ＋ 表参道</b><button type="button" class="jp" data-addr="東京都渋谷区神宮前1丁目">竹下通り</button></p>
-              <p class="pl-m">🚉 JR 原宿站竹下口出来就是 · 周日人非常多</p>
+              <p class="pl-m"><span class="r loc"><i>🚉</i><span>JR 原宿站竹下口出来就是</span></span><span class="r"><i>⚠️</i><span>周日人非常多</span></span></p>
             </div><a class="go" href="https://www.google.com/maps/dir/?api=1&amp;travelmode=transit&amp;destination=竹下通り" target="_blank" rel="noopener">导航</a></div>
             <p>竹下通看网红小吃和周边，表参道逛潮店、拍照。15:00 沿 Cat Street 步行到涩谷，约 20 分。</p>
           </div></li>
           <li><time>15:40–17:30</time><div class="c">
             <div class="pl"><div class="pl-b">
               <p class="pl-h"><b>涩谷SKY</b><button type="button" class="jp" data-addr="東京都渋谷区渋谷2-24-12 渋谷スクランブルスクエア 14F">SHIBUYA SKY</button></p>
-              <p class="pl-m">🚉 涩谷站直连，渋谷スクランブルスクエア 14F 入口，提前 10 分钟到</p>
+              <p class="pl-m"><span class="r loc"><i>🚉</i><span>涩谷站直连，渋谷スクランブルスクエア 14F 入口，提前 10 分钟到</span></span></p>
             </div><a class="go" href="https://www.google.com/maps/dir/?api=1&amp;travelmode=transit&amp;destination=SHIBUYA+SKY" target="_blank" rel="noopener">导航</a></div>
             <ul>
               <li><b>日落约 16:30</b>，入场后可以待到闭馆，日落、蓝调时刻、夜景一次看完。</li>
@@ -547,21 +680,21 @@ footer{color:var(--muted);font-size:13px;text-align:center;padding:8px 16px 40px
           <li><time>17:45–19:00</time><div class="c">
             <div class="pl"><div class="pl-b">
               <p class="pl-h"><b>宝可梦中心涩谷 ＋ Nintendo TOKYO</b><button type="button" class="jp" data-name="ポケモンセンター&#8203;シブヤ" data-addr="東京都渋谷区宇田川町15-1 渋谷PARCO 6F">渋谷PARCO 6F ポケモンセンターシブヤ</button></p>
-              <p class="pl-m">🕘 10:00–21:00 · 官方周边、礼盒、新弹现货；热门卡限购，常早早售罄。两家在同一层</p>
+              <p class="pl-m"><span class="r"><i>🕘</i><span>10:00–21:00</span></span><span class="r"><i>🃏</i><span>官方周边、礼盒、新弹现货；热门卡限购，常早早售罄。两家在同一层</span></span></p>
             </div><a class="go" href="https://www.google.com/maps/dir/?api=1&amp;travelmode=transit&amp;destination=ポケモンセンターシブヤ" target="_blank" rel="noopener">导航</a></div>
             <div class="pl"><div class="pl-b">
               <p class="pl-h"><b>Card Kingdom 涩谷109旁店</b><button type="button" class="jp" data-addr="東京都渋谷区&#8203;道玄坂2-30-4 玉久ビル 2F">カードキングダム 渋谷109ヨコ店</button></p>
-              <p class="pl-m">🚉 JR 涩谷站八公口步行约 4 分，就在 109 旁边 · 🕘 13:00–21:00，全年无休</p>
+              <p class="pl-m"><span class="r loc"><i>🚉</i><span>JR 涩谷站八公口步行约 4 分，就在 109 旁边</span></span><span class="r"><i>🕘</i><span>13:00–21:00，全年无休</span></span></p>
             </div><a class="go" href="https://www.google.com/maps/dir/?api=1&amp;travelmode=transit&amp;destination=東京都渋谷区道玄坂2-30-4" target="_blank" rel="noopener">导航</a></div>
           </div></li>
           <li><time>19:00</time><div class="c">
             <div class="pl"><div class="pl-b">
               <p class="pl-h"><b>晚餐：魚べい 渋谷道玄坂店（寿司）</b><button type="button" class="jp" data-addr="東京都渋谷区&#8203;道玄坂2-29-11 第六セントラルビル1F">魚べい 渋谷道玄坂店</button></p>
-              <p class="pl-m">🚉 从 Card Kingdom 109 旁店走过去约 3 分，JR 涩谷站八公口步行约 5 分 · 🕘 周日 10:30–23:00（22:30 最后点餐）· 💴 每盘 ¥110 起，一人约 ¥1,500–2,000；现金或信用卡</p>
+              <p class="pl-m"><span class="r loc"><i>🚉</i><span>从 Card Kingdom 109 旁店走过去约 3 分，JR 涩谷站八公口步行约 5 分</span></span><span class="r"><i>🕘</i><span>周日 10:30–23:00（22:30 最后点餐）</span></span><span class="r"><i>💴</i><span>每盘 ¥110 起，一人约 ¥1,500–2,000；现金或信用卡</span></span></p>
             </div><a class="go" href="https://www.google.com/maps/dir/?api=1&amp;travelmode=transit&amp;destination=魚べい+渋谷道玄坂店" target="_blank" rel="noopener">导航</a></div>
             <p>门口机器取号，叫号入座；座位上的触屏点单，能切换中文，寿司顺着轨道直接送到面前。</p>
           </div></li>
-          <li><time>20:00</time><div class="c">下坡走约 5 分到涩谷十字路口看夜景、忠犬八公像 → JR 山手线回新宿约 7 分</div></li>
+          <li><time>20:00</time><div class="c"><p class="lead">涩谷十字路口、八公像</p><p class="more">下坡走约 5 分到涩谷十字路口看夜景、忠犬八公像 → JR 山手线回新宿约 7 分</p></div></li>
         </ol>
       </div>
     </article>
@@ -577,48 +710,48 @@ footer{color:var(--muted);font-size:13px;text-align:center;padding:8px 16px 40px
           <li><i>🎫</i><span>富士回游 3号 新宿 7:30 → 河口湖 9:28，全车指定</span></li>
           <li><i>🎫</i><span>到站在巴士柜台买周游巴士 2 日券 ¥2,000，明天傍晚回酒店也用它</span></li>
           <li><i>⏰</i><span>缆车上行末班 16:20</span></li>
-          <li><i>🏨</i><span>秀峰阁湖月：红线「久保田一竹美術館」站门口；晚餐在房间吃，19:00 前要到酒店</span></li>
+          <li><i>🏨</i><span><a href="#stay-fj">秀峰阁湖月</a>：红线「久保田一竹美術館」站门口；晚餐在房间吃，19:00 前要到酒店</span></li>
         </ul>
         <ol class="tl">
-          <li><time>07:30</time><div class="c">JR 新宿站坐<b>富士回游 3号</b>，9:28 到河口湖；从酒店走到西口检票口约 3 分，7:10 出门 · えきねっと网上无票 ¥4,100<span class="tag bk">全车指定</span></div></li>
+          <li class="mv" data-i="🚃"><time>07:30</time><div class="c"><p class="lead">新宿 → 河口湖</p><p class="more">JR 新宿站坐<b>富士回游 3号</b>，9:28 到河口湖；从酒店走到西口检票口约 3 分，7:10 出门 · えきねっと网上无票 ¥4,100<span class="tag bk">全车指定</span></p></div></li>
           <li><time>09:30</time><div class="c">
             <div class="pl"><div class="pl-b">
               <p class="pl-h"><b>河口湖站</b><button type="button" class="jp" data-addr="山梨県南都留郡&#8203;富士河口湖町船津3641">河口湖駅</button></p>
-              <p class="pl-m">周游巴士从站前发车，在车站的巴士柜台买 2 日券</p>
+              <p class="pl-m"><span class="r loc"><i>🚌</i><span>周游巴士从站前发车，在车站的巴士柜台买 2 日券</span></span></p>
             </div><a class="go" href="https://www.google.com/maps/dir/?api=1&amp;travelmode=transit&amp;destination=河口湖駅" target="_blank" rel="noopener">导航</a></div>
           </div></li>
           <li><time>09:45</time><div class="c">
-            坐红线巴士，10:06 到「久保田一竹美術館」站，背包先寄存在酒店前台（15:00 后才能入住）。
+            <p class="lead">先去酒店寄存背包</p><p class="more">坐红线巴士，10:06 到「久保田一竹美術館」站，背包先寄存在酒店前台（15:00 后才能入住）。</p>
             <div class="pl"><div class="pl-b">
               <p class="pl-h"><b>秀峰阁湖月</b><button type="button" class="jp" data-addr="山梨県南都留郡&#8203;富士河口湖町河口2312">秀峰閣湖月</button></p>
-              <p class="pl-m">🚏 红线「久保田一竹美術館」站下车即到，河口湖站坐红线约 21 分 · 🕒 15:00 入住、10:00 退房</p>
+              <p class="pl-m"><span class="r loc"><i>🚏</i><span>红线「久保田一竹美術館」站下车即到，河口湖站坐红线约 21 分</span></span><span class="r"><i>🕒</i><span>15:00 入住、10:00 退房</span></span></p>
             </div><a class="go" href="https://www.google.com/maps/dir/?api=1&amp;travelmode=transit&amp;destination=秀峰閣湖月" target="_blank" rel="noopener">导航</a></div>
             <p>10:21 再坐同方向的红线，10:27 到「河口湖自然生活館」站。今天顺着红线走：大石公园 → 八音盒之森 → 缆车 → 回酒店。</p>
           </div></li>
           <li><time>10:30–11:50</time><div class="c">
             <div class="pl"><div class="pl-b">
               <p class="pl-h"><b>大石公园</b><button type="button" class="jp" data-addr="山梨県南都留郡&#8203;富士河口湖町大石2585">大石公園</button></p>
-              <p class="pl-m">🚏 红线「河口湖自然生活館」站 · 免费</p>
+              <p class="pl-m"><span class="r loc"><i>🚏</i><span>红线「河口湖自然生活館」站</span></span><span class="r"><i>💴</i><span>免费</span></span></p>
             </div><a class="go" href="https://www.google.com/maps/dir/?api=1&amp;travelmode=transit&amp;destination=大石公園+富士河口湖町" target="_blank" rel="noopener">导航</a></div>
             <p>湖面和富士山同框的经典机位，上午能见度最好；冬天没有花海，但雪顶更清楚。旁边的自然生活馆是伴手礼店加咖啡（有蓝莓果酱）。</p>
           </div></li>
-          <li><time>11:57</time><div class="c">「河口湖自然生活館」站坐红线（往河口湖站方向），12:04 到「音楽と森の美術館」站</div></li>
+          <li class="mv" data-i="🚌"><time>11:57</time><div class="c"><p class="lead">大石公园 → 八音盒之森</p><p class="more">「河口湖自然生活館」站坐红线（往河口湖站方向），12:04 到「音楽と森の美術館」站</p></div></li>
           <li><time>12:05–14:45</time><div class="c">
             <div class="pl"><div class="pl-b">
               <p class="pl-h"><b>八音盒之森</b><button type="button" class="jp" data-addr="山梨県南都留郡&#8203;富士河口湖町河口3077-20">河口湖&#8203;音楽と森の美術館</button></p>
-              <p class="pl-m">🚏 红线「音楽と森の美術館」站下车即到 · 🕘 10:00–17:30（17:00 停止入场），12/28 照常开馆 · 💴 平日 ¥1,800，门口买票，能用支付宝、微信</p>
+              <p class="pl-m"><span class="r loc"><i>🚏</i><span>红线「音楽と森の美術館」站下车即到</span></span><span class="r"><i>🕘</i><span>10:00–17:30（17:00 停止入场），12/28 照常开馆</span></span><span class="r"><i>💴</i><span>平日 ¥1,800，门口买票，能用支付宝、微信</span></span></p>
             </div><a class="go" href="https://www.google.com/maps/dir/?api=1&amp;travelmode=transit&amp;destination=河口湖音楽と森の美術館" target="_blank" rel="noopener">导航</a></div>
             <p>进馆先去 2 楼「森のレストラン」吃午饭：奶油炖鸡（チキンストロガノフ）¥1,980；午餐 11:00–15:00（14:30 最后点餐），不收预约，一顿约 1 小时，能用支付宝、微信。吃完逛欧式庭园和八音盒展厅，拍照很出片。</p>
           </div></li>
-          <li><time>14:49</time><div class="c">「音楽と森の美術館」站坐红线（往河口湖站方向），14:56 到「遊覧船・ロープウェイ入口」站</div></li>
+          <li class="mv" data-i="🚌"><time>14:49</time><div class="c"><p class="lead">八音盒之森 → 缆车</p><p class="more">「音楽と森の美術館」站坐红线（往河口湖站方向），14:56 到「遊覧船・ロープウェイ入口」站</p></div></li>
           <li><time>15:00–16:40</time><div class="c">
             <div class="pl"><div class="pl-b">
               <p class="pl-h"><b>富士山全景缆车</b><button type="button" class="jp" data-addr="山梨県南都留郡&#8203;富士河口湖町浅川1163-1">富士山&#8203;パノラマ&#8203;ロープウェイ</button></p>
-              <p class="pl-m">🚏 红线「遊覧船・ロープウェイ入口」站，河口湖站步行 10–15 分 · ⏰ 12–2 月上行末班 16:20、下行末班 16:40 · 💴 往返 ¥1,200，现场买 · 大风、大雪停运</p>
+              <p class="pl-m"><span class="r loc"><i>🚏</i><span>红线「遊覧船・ロープウェイ入口」站，河口湖站步行 10–15 分</span></span><span class="r"><i>⏰</i><span>12–2 月上行末班 16:20、下行末班 16:40</span></span><span class="r"><i>💴</i><span>往返 ¥1,200，现场买</span></span><span class="r"><i>⚠️</i><span>大风、大雪停运</span></span></p>
             </div><a class="go" href="https://www.google.com/maps/dir/?api=1&amp;travelmode=transit&amp;destination=富士山パノラマロープウェイ" target="_blank" rel="noopener">导航</a></div>
             <p>从山顶俯瞰河口湖和富士山（旧名「咔嚓咔嚓山缆车」）。</p>
           </div></li>
-          <li><time>16:56</time><div class="c">「遊覧船・ロープウェイ入口」站坐红线，17:06 到「久保田一竹美術館」站 → 入住、泡温泉，晚餐在房间吃</div></li>
+          <li class="mv" data-i="🚌"><time>16:56</time><div class="c"><p class="lead">缆车 → 酒店</p><p class="more">「遊覧船・ロープウェイ入口」站坐红线，17:06 到「久保田一竹美術館」站 → 入住、泡温泉，晚餐在房间吃</p></div></li>
         </ol>
         <p class="note">河口湖餐馆很多 20 点前就关门，年末还有店休息，提前在便利店囤水和零食。天黑后湖边又冷又暗，别走夜路。</p>
       </div>
@@ -636,35 +769,35 @@ footer{color:var(--muted);font-size:13px;text-align:center;padding:8px 16px 40px
           <li><i>🚌</i><span>滑雪接驳巴士要预约：河口湖站 11:15 发车，10:55 前到站前柜台报到；回程 16:45</span></li>
           <li><i>🎿</i><span>雪场计划 12 月中旬开业，出发前看<a href="https://www.fujiten.net/slopeguide/condition/" target="_blank" rel="noopener">雪道开放情况</a>；没开就下午在河口湖站周边买伴手礼，再坐红线回酒店泡温泉</span></li>
           <li><i>👟</i><span>穿防滑鞋（忠灵塔台阶冬天会结冰）；手套、帽子、墨镜雪场租不到，出门带上</span></li>
-          <li><i>🚕</i><span>7:40 的出租车前一晚请酒店前台代叫（富士急山梨ハイヤー <a href="tel:+81-555-22-1800">0555-22-1800</a>）</span></li>
-          <li><i>🏨</i><span>还住秀峰阁湖月，晚餐 19:00 前要到酒店</span></li>
+          <li><i>🚕</i><span>7:40 的出租车入住时请前台约好（富士急山梨ハイヤー <a href="tel:+81-555-22-1800">0555-22-1800</a>）</span></li>
+          <li><i>🏨</i><span>还住<a href="#stay-fj">秀峰阁湖月</a>，晚餐 19:00 前要到酒店</span></li>
         </ul>
         <ol class="tl">
-          <li><time>06:30</time><div class="c">在房间窗前看日出，拍晨光染红的「红富士」；无风无云时湖面还有倒影（逆富士）</div></li>
-          <li><time>07:00</time><div class="c">酒店早餐。入住时把早餐约在最早一档，并请前台叫好 7:40 的出租车去河口湖站（红线巴士 9 点后才发车，约 10 分钟车程）。中午不回酒店，滑雪要用的东西一起带上。</div></li>
-          <li><time>08:03</time><div class="c">河口湖站坐<b>富士急行线普通车</b>，8:17 到「下吉田」站 · ¥310<span class="tag ic">刷IC</span></div></li>
+          <li><time>06:30</time><div class="c"><p class="lead">在房间窗前看日出，拍晨光染红的「红富士」</p><p class="more">无风无云时湖面还有倒影（逆富士）</p></div></li>
+          <li><time>07:00</time><div class="c"><p class="lead">酒店早餐，7:40 打车去河口湖站</p><p class="more">入住时把早餐约在最早一档，并请前台叫好 7:40 的出租车去河口湖站（红线巴士 9 点后才发车，约 10 分钟车程）。中午不回酒店，滑雪要用的东西一起带上。</p></div></li>
+          <li class="mv" data-i="🚃"><time>08:03</time><div class="c"><p class="lead">河口湖站 → 下吉田</p><p class="more">河口湖站坐<b>富士急行线普通车</b>，8:17 到「下吉田」站 · ¥310<span class="tag ic">刷IC</span></p></div></li>
           <li><time>08:30–09:45</time><div class="c">
             <div class="pl"><div class="pl-b">
               <p class="pl-h"><b>忠灵塔（新仓山浅间公园）</b><button type="button" class="jp" data-addr="山梨県富士吉田市浅間2-4-1">新倉山浅間公園</button></p>
-              <p class="pl-m">🚉 下吉田站步行 10–15 分到入口，再爬 398 级台阶 · 免费、24 小时</p>
+              <p class="pl-m"><span class="r loc"><i>🚉</i><span>下吉田站步行 10–15 分到入口，再爬 398 级台阶</span></span><span class="r"><i>🕘</i><span>免费、24 小时</span></span></p>
             </div><a class="go" href="https://www.google.com/maps/dir/?api=1&amp;travelmode=transit&amp;destination=新倉山浅間公園" target="_blank" rel="noopener">导航</a></div>
             <div class="pl"><div class="pl-b">
               <p class="pl-h"><b>本町通</b><button type="button" class="jp">富士吉田 本町通り</button></p>
-              <p class="pl-m">🚉 下吉田站步行约 5 分 · 商店街尽头就是富士山；注意车流，别站到马路中间</p>
+              <p class="pl-m"><span class="r loc"><i>🚉</i><span>下吉田站步行约 5 分</span></span><span class="r"><i>📷</i><span>商店街尽头就是富士山；注意车流，别站到马路中间</span></span></p>
             </div><a class="go" href="https://www.google.com/maps/dir/?api=1&amp;travelmode=transit&amp;destination=富士吉田+本町通り" target="_blank" rel="noopener">导航</a></div>
             <p>回程坐下吉田 9:59 的普通车，10:12 到河口湖站 · ¥310<span class="tag ic">刷IC</span></p>
           </div></li>
           <li><time>10:45</time><div class="c">
             <div class="pl"><div class="pl-b">
               <p class="pl-h"><b>接驳巴士报到</b><button type="button" class="jp" data-addr="河口湖駅の目の前、&#8203;4階建てのビル">富士観光開発ビル</button></p>
-              <p class="pl-m">🚉 河口湖站出站就到（站前的 4 层楼），1 楼特设柜台 · 发车前 30 分钟开始受理，最晚 10:55 报到 · 报到时说要坐几点的回程车（先到先选，满了只能换班次）· ☎ <a href="tel:+81-555-73-1391">0555-73-1391</a></p>
+              <p class="pl-m"><span class="r loc"><i>🚉</i><span>河口湖站出站就到（站前的 4 层楼），1 楼特设柜台</span></span><span class="r"><i>⏰</i><span>发车前 30 分钟开始受理，最晚 10:55 报到</span></span><span class="r"><i>💡</i><span>报到时说要坐几点的回程车（先到先选，满了只能换班次）</span></span><span class="r"><i>☎</i><span><a href="tel:+81-555-73-1391">0555-73-1391</a></span></span></p>
             </div><a class="go" href="https://www.google.com/maps/dir/?api=1&amp;travelmode=transit&amp;destination=河口湖駅" target="_blank" rel="noopener">导航</a></div>
             <p><b>11:15 发车</b>，过时不等。</p>
           </div></li>
           <li><time>11:45–16:00</time><div class="c">
             <div class="pl"><div class="pl-b">
               <p class="pl-h"><b>富士天滑雪场</b><button type="button" class="jp" data-addr="山梨県南都留郡&#8203;鳴沢村字富士山8545-1">ふじてん&#8203;スノーリゾート</button></p>
-              <p class="pl-m">🚌 接驳巴士约 30 分直达 · ⏰ 缆车 9:00–16:30 · 💴 成人 4 小时券 ¥5,800、1 日券 ¥6,800（年末价），另付雪票卡押金 ¥500，还卡退 · ☎ <a href="tel:+81-555-85-2000">0555-85-2000</a></p>
+              <p class="pl-m"><span class="r loc"><i>🚌</i><span>接驳巴士约 30 分直达</span></span><span class="r"><i>⏰</i><span>缆车 9:00–16:30</span></span><span class="r"><i>💴</i><span>成人 4 小时券 ¥5,800、1 日券 ¥6,800（年末价），另付雪票卡押金 ¥500，还卡退</span></span><span class="r"><i>☎</i><span><a href="tel:+81-555-85-2000">0555-85-2000</a></span></span></p>
             </div><a class="go" href="https://www.google.com/maps/dir/?api=1&amp;travelmode=driving&amp;destination=ふじてんスノーリゾート" target="_blank" rel="noopener">导航</a></div>
             <p>到了先换衣服、吃午饭，<b>12:30 再去租雪板</b>：下午半日价 ¥4,500，12:30 前租要按 1 日价 ¥5,500。12:45 左右开滑。</p>
             <ul>
@@ -673,8 +806,8 @@ footer{color:var(--muted);font-size:13px;text-align:center;padding:8px 16px 40px
               <li><b>吃饭、换衣</b>：更衣室和储物柜（¥300 起）都在中心楼「センターハウス」。午饭在 2 楼「ヨーデル」吃富士山咖喱 ¥1,300，12 点后人多，到了先吃。</li>
             </ul>
           </div></li>
-          <li><time>16:00</time><div class="c">收板，还雪具、退雪票卡押金、换衣服</div></li>
-          <li><time>16:45</time><div class="c">接驳巴士回河口湖站，约 17:15 到 → 坐红线（15 分钟一班）约 21 分到「久保田一竹美術館」站 → 泡温泉，晚餐在房间吃</div></li>
+          <li><time>16:00</time><div class="c"><p class="lead">收板，还雪具、退雪票卡押金、换衣服</p></div></li>
+          <li class="mv" data-i="🚌"><time>16:45</time><div class="c"><p class="lead">雪场 → 酒店</p><p class="more">接驳巴士回河口湖站，约 17:15 到 → 坐红线（15 分钟一班）约 21 分到「久保田一竹美術館」站 → 泡温泉，晚餐在房间吃</p></div></li>
         </ol>
         <p class="note"><b>两天都看不到富士山</b>：阴天照样能滑雪，按计划走；五合目冬季常封路，别去碰运气。</p>
       </div>
@@ -691,52 +824,52 @@ footer{color:var(--muted);font-size:13px;text-align:center;padding:8px 16px 40px
           <li><i>🎫</i><span>8:30 河口湖站坐高速巴士，10:27 到东京站；11:30 换 Nozomi 29 号去新大阪</span></li>
           <li><i>🚄</i><span>Nozomi 只在东京站、品川站上车，<b>不从新宿发车</b>；全车指定，只能坐订好的那班</span></li>
           <li><i>⏰</i><span>巴士到站和新干线发车之间留了 1 小时，防年末高速堵车</span></li>
-          <li><i>🏨</i><span>APA 酒店〈难波站前塔〉：地铁なんば站 30 号出口步行约 2 分，连住两晚；宅急便的箱子寄到这里</span></li>
+          <li><i>🏨</i><span><a href="#stay-os">APA 酒店〈难波站前塔〉</a>：地铁なんば站 30 号出口步行约 2 分，连住两晚；宅急便的箱子寄到这里</span></li>
         </ul>
         <ol class="tl">
-          <li><time>07:00</time><div class="c">酒店早餐、退房。早餐约最早一档，请前台前一晚叫好 7:50 的出租车去河口湖站（红线巴士 9 点后才发车）</div></li>
-          <li><time>08:30</time><div class="c">河口湖站 → 东京站 直达高速巴士，10:27 到东京站日本桥口，步行约 5 分到八重洲南口 · 网上付款 ¥2,250<span class="tag bk">要预约</span></div></li>
-          <li><time>10:35</time><div class="c">在八重洲南口的新干线售票机取 SmartEX 订的纸质票，进检票口；检票口内的「PLUSTA Bento」（5:40–22:00）买便当，车上当午饭，约 ¥1,000–1,500</div></li>
-          <li><time>11:30</time><div class="c">东京站坐 Nozomi 29 号（のぞみ29号，开往博多），14:00 到新大阪下车 · ¥14,920<span class="tag bk">全车指定</span></div></li>
+          <li><time>07:00</time><div class="c"><p class="lead">酒店早餐、退房，7:50 打车去河口湖站</p><p class="more">出租车入住时已请前台约好（红线巴士 9 点后才发车）</p></div></li>
+          <li class="mv" data-i="🚌"><time>08:30</time><div class="c"><p class="lead">河口湖 → 东京站</p><p class="more">河口湖站 → 东京站 直达高速巴士，10:27 到东京站日本桥口，步行约 5 分到八重洲南口 · 网上付款 ¥2,250<span class="tag bk">要预约</span></p></div></li>
+          <li><time>10:35</time><div class="c"><p class="lead">取新干线票、买便当</p><p class="more">在八重洲南口的新干线售票机取 SmartEX 订的纸质票，进检票口；检票口内的「PLUSTA Bento」（5:40–22:00）买便当，车上当午饭，约 ¥1,000–1,500</p></div></li>
+          <li class="mv" data-i="🚄"><time>11:30</time><div class="c"><p class="lead">东京 → 新大阪</p><p class="more">东京站坐 Nozomi 29 号（のぞみ29号，开往博多），14:00 到新大阪下车 · ¥14,920<span class="tag bk">全车指定</span></p></div></li>
           <li><time>14:00</time><div class="c">
-            到新大阪站，换地铁御堂筋线到「なんば」站，约 15 分 · ¥290<span class="tag ic">刷IC</span>
+            <p class="lead">新大阪 → 难波，先去酒店</p><p class="more">到新大阪站，换地铁御堂筋线到「なんば」站，约 15 分 · ¥290<span class="tag ic">刷IC</span></p>
             <div class="pl"><div class="pl-b">
               <p class="pl-h"><b>APA 酒店〈难波站前塔〉</b><button type="button" class="jp" data-addr="大阪府大阪市浪速区&#8203;湊町1-2-13">アパホテル＆リゾート&#8203;〈大阪なんば&#8203;駅前タワー〉</button></p>
-              <p class="pl-m">🚉 地铁なんば站 30 号出口步行约 2 分 · 🕒 15:00 入住、10:00 退房</p>
+              <p class="pl-m"><span class="r loc"><i>🚉</i><span>地铁なんば站 30 号出口步行约 2 分</span></span><span class="r"><i>🕒</i><span>15:00 入住、10:00 退房</span></span></p>
             </div><a class="go" href="https://www.google.com/maps/dir/?api=1&amp;travelmode=transit&amp;destination=アパホテル＆リゾート大阪なんば駅前タワー" target="_blank" rel="noopener">导航</a></div>
             <p>15:00 入住，在前台确认宅急便寄来的箱子到了。</p>
           </div></li>
           <li><time>15:30–17:00</time><div class="c">
             <div class="pl"><div class="pl-b">
               <p class="pl-h"><b>宝可梦中心大阪DX</b><button type="button" class="jp" data-addr="大阪府大阪市中央区&#8203;心斎橋筋1-7-1 大丸心斎橋店 本館9F">ポケモンセンター&#8203;オーサカDX</button></p>
-              <p class="pl-m">🚉 地铁御堂筋线心斋桥站南检票口，地下通道直连大丸，本馆 9F · 🕘 10:00–20:00（年末以官网 12 月公告为准）</p>
+              <p class="pl-m"><span class="r loc"><i>🚉</i><span>地铁御堂筋线心斋桥站南检票口，地下通道直连大丸，本馆 9F</span></span><span class="r"><i>🕘</i><span>10:00–20:00（年末以官网 12 月公告为准）</span></span></p>
             </div><a class="go" href="https://www.google.com/maps/dir/?api=1&amp;travelmode=transit&amp;destination=ポケモンセンターオーサカDX" target="_blank" rel="noopener">导航</a></div>
           </div></li>
           <li><time>17:00–18:00</time><div class="c">
             <div class="pl"><div class="pl-b">
               <p class="pl-h"><b>道顿堀 格力高跑跑人</b><button type="button" class="jp" data-addr="大阪府大阪市中央区&#8203;道頓堀1-10-4">道頓堀 グリコサイン（戎橋）</button></p>
-              <p class="pl-m">🚉 地铁なんば站 14 号出口步行约 5 分 · 💡 日落（约 16:55）后亮灯到 24:00</p>
+              <p class="pl-m"><span class="r loc"><i>🚉</i><span>地铁なんば站 14 号出口步行约 5 分</span></span><span class="r"><i>💡</i><span>日落（约 16:55）后亮灯到 24:00</span></span></p>
             </div><a class="go" href="https://www.google.com/maps/dir/?api=1&amp;travelmode=transit&amp;destination=グリコサイン+道頓堀" target="_blank" rel="noopener">导航</a></div>
           </div></li>
           <li><time>18:00–19:30</time><div class="c">
             <p class="lead">日本桥电电城淘卡</p>
             <div class="pl"><div class="pl-b">
               <p class="pl-h"><b>Mandarake Grand Chaos</b><button type="button" class="jp" data-addr="大阪府大阪市浪速区&#8203;日本橋4-12-6">まんだらけ グランドカオス</button></p>
-              <p class="pl-m">🚉 地铁堺筋线恵美須町站 1B 出口步行约 6 分 · 🕘 12:00–20:00，全年无休 · 卡牌在 6F</p>
+              <p class="pl-m"><span class="r loc"><i>🚉</i><span>地铁堺筋线恵美須町站 1B 出口步行约 6 分</span></span><span class="r"><i>🕘</i><span>12:00–20:00，全年无休</span></span><span class="r"><i>🃏</i><span>卡牌在 6F</span></span></p>
             </div><a class="go" href="https://www.google.com/maps/dir/?api=1&amp;travelmode=transit&amp;destination=まんだらけ+グランドカオス" target="_blank" rel="noopener">导航</a></div>
             <div class="pl"><div class="pl-b">
               <p class="pl-h"><b>晴れる屋2 难波店</b><button type="button" class="jp" data-addr="大阪府大阪市中央区&#8203;難波千日前7-10 COCONAMBA 5F">晴れる屋2 なんば店</button></p>
-              <p class="pl-m">🚉 南海なんば站步行约 2 分 · 🕘 平日 12:00–21:00，周末节假日 10:00–21:00，全年无休 · 宝可梦卡专门店</p>
+              <p class="pl-m"><span class="r loc"><i>🚉</i><span>南海なんば站步行约 2 分</span></span><span class="r"><i>🕘</i><span>平日 12:00–21:00，周末节假日 10:00–21:00，全年无休</span></span><span class="r"><i>🃏</i><span>宝可梦卡专门店</span></span></p>
             </div><a class="go" href="https://www.google.com/maps/dir/?api=1&amp;travelmode=transit&amp;destination=大阪市中央区難波千日前7-10" target="_blank" rel="noopener">导航</a></div>
             <div class="pl"><div class="pl-b">
               <p class="pl-h"><b>Card Labo 难波店</b><button type="button" class="jp" data-addr="大阪府大阪市浪速区&#8203;日本橋3-8-16 安田ビル1F">カードラボ なんば店</button></p>
-              <p class="pl-m">🚉 南海なんば站南口步行约 3 分 · 🕘 平日 11:00–20:00，周末节假日 10:00–20:00</p>
+              <p class="pl-m"><span class="r loc"><i>🚉</i><span>南海なんば站南口步行约 3 分</span></span><span class="r"><i>🕘</i><span>平日 11:00–20:00，周末节假日 10:00–20:00</span></span></p>
             </div><a class="go" href="https://www.google.com/maps/dir/?api=1&amp;travelmode=transit&amp;destination=カードラボ+なんば店" target="_blank" rel="noopener">导航</a></div>
           </div></li>
           <li><time>19:30</time><div class="c">
             <div class="pl"><div class="pl-b">
               <p class="pl-h"><b>晚餐：千房 千日前本店（大阪烧）</b><button type="button" class="jp" data-addr="大阪府大阪市中央区&#8203;難波千日前11-27 道風ビル1F～2F">千房 千日前本店</button></p>
-              <p class="pl-m">🚉 地铁なんば站 2 号出口步行约 5 分，从 Card Labo 难波店走过去约 7 分 · 🕘 11:00–23:00（22:00 最后点餐），去年 12/30 照常营业 · 💴 招牌道顿堀烧 ¥1,480 起，能用支付宝、微信，能刷 IC</p>
+              <p class="pl-m"><span class="r loc"><i>🚉</i><span>地铁なんば站 2 号出口步行约 5 分，从 Card Labo 难波店走过去约 7 分</span></span><span class="r"><i>🕘</i><span>11:00–23:00（22:00 最后点餐），去年 12/30 照常营业</span></span><span class="r"><i>💴</i><span>招牌道顿堀烧 ¥1,480 起，能用支付宝、微信，能刷 IC</span></span></p>
             </div><a class="go" href="https://www.google.com/maps/dir/?api=1&amp;travelmode=transit&amp;destination=千房+千日前本店" target="_blank" rel="noopener">导航</a></div>
             <p>吃完步行约 10 分回酒店。</p>
           </div></li>
@@ -755,29 +888,29 @@ footer{color:var(--muted);font-size:13px;text-align:center;padding:8px 16px 40px
           <li><i>🎫</i><span>1 日券（Studio Pass）12/31 玩到 17:00 闭园；Express 4 含超级任天堂世界区域入场确约</span></li>
           <li><i>📱</i><span>入园先打开 USJ 官方 App</span></li>
           <li><i>⏰</i><span>开园前约 1 小时到；开园时间出发前 7 天看官网日历</span></li>
-          <li><i>🏨</i><span>还住 APA 酒店</span></li>
+          <li><i>🏨</i><span>还住 <a href="#stay-os">APA 酒店</a></span></li>
         </ul>
         <div class="pl"><div class="pl-b">
           <p class="pl-h"><b>日本环球影城</b><button type="button" class="jp" data-addr="大阪府大阪市此花区桜島2-1-33">ユニバーサル・スタジオ・ジャパン</button></p>
-          <p class="pl-m">🚉 JR 梦咲线「ユニバーサルシティ」站步行约 3 分 · 🕘 12/31 17:00 闭园</p>
+          <p class="pl-m"><span class="r loc"><i>🚉</i><span>JR 梦咲线「ユニバーサルシティ」站步行约 3 分</span></span><span class="r"><i>🕘</i><span>12/31 17:00 闭园</span></span></p>
         </div><a class="go" href="https://www.google.com/maps/dir/?api=1&amp;travelmode=transit&amp;destination=ユニバーサル・スタジオ・ジャパン" target="_blank" rel="noopener">导航</a></div>
 <p class="lead" style="margin-top:12px">时间线</p>
         <ol class="tl">
-          <li><time>开园前</time><div class="c">提前约 1 小时到。酒店步行约 2 分到阪神「大阪難波」站（西检票口）→ 阪神なんば线到「西九条」约 9 分 → 换 JR 梦咲线到「ユニバーサルシティ」约 5 分 → 步行约 3 分；全程约 25 分 · ¥400<span class="tag ic">刷IC</span></div></li>
-          <li><time>入园后</time><div class="c">打开 App；超级任天堂世界和 Express 上印了时间的项目，按票面时间去</div></li>
+          <li class="mv" data-i="🚃"><time>开园前</time><div class="c"><p class="lead">酒店 → USJ</p><p class="more">提前约 1 小时到。酒店步行约 2 分到阪神「大阪難波」站（西检票口）→ 阪神なんば线到「西九条」约 9 分 → 换 JR 梦咲线到「ユニバーサルシティ」约 5 分 → 步行约 3 分；全程约 25 分 · ¥400<span class="tag ic">刷IC</span></p></div></li>
+          <li><time>入园后</time><div class="c"><p class="lead">打开 USJ 官方 App</p><p class="more">超级任天堂世界和 Express 上印了时间的项目，按票面时间去</p></div></li>
           <li><time>顺序</time><div class="c"><ol>
             <li><b>超级任天堂世界</b>：马里奥赛车、耀西冒险、咚奇刚国度（ドンキーコングのクレイジー・トロッコ，人气很高）。</li>
             <li><b>哈利波特魔法世界</b>：禁忌之旅、鹰马的飞行、黄油啤酒。</li>
             <li>好莱坞美梦·乘车游、侏罗纪公园乘船游、飞天翼龙。</li>
           </ol></div></li>
-          <li><time>11:00</time><div class="c">提前吃午饭，避开 12–13 点的饭点：园区的火鸡腿</div></li>
-          <li><time>下午</time><div class="c">小黄人乐园补拍照片、买周边。季节限定：Universal Holiday Wonders（到 1/17）、《葬送的芙莉莲》联动（到 1/11）。</div></li>
-          <li><time>16:30</time><div class="c">开始往出口走，17:00 闭园</div></li>
-          <li><time>17:00</time><div class="c">原路坐 JR、阪神回「大阪難波」站，约 25 分 · ¥400<span class="tag ic">刷IC</span></div></li>
+          <li><time>11:00</time><div class="c"><p class="lead">提前吃午饭，避开 12–13 点的饭点：园区的火鸡腿</p></div></li>
+          <li><time>下午</time><div class="c"><p class="lead">小黄人乐园补拍照片、买周边</p><p class="more">季节限定：Universal Holiday Wonders（到 1/17）、《葬送的芙莉莲》联动（到 1/11）。</p></div></li>
+          <li><time>16:30</time><div class="c"><p class="lead">开始往出口走，17:00 闭园</p></div></li>
+          <li class="mv" data-i="🚃"><time>17:00</time><div class="c"><p class="lead">USJ → 难波</p><p class="more">原路坐 JR、阪神回「大阪難波」站，约 25 分 · ¥400<span class="tag ic">刷IC</span></p></div></li>
           <li><time>18:00</time><div class="c">
             <div class="pl"><div class="pl-b">
               <p class="pl-h"><b>晚餐：Tsurutontan 乌冬面 宗右卫门町店</b><button type="button" class="jp" data-addr="大阪府大阪市中央区&#8203;宗右衛門町3-17">つるとんたん 宗右衛門町店</button></p>
-              <p class="pl-m">🚉 阪神「大阪難波」站步行约 12 分，在道顿堀川北岸 · 🕘 每天 11:00 开到次日清晨，去年 12/31 照常营业 · 💴 招牌大判きつね乌冬 ¥980，面加到 3 份同价；带好现金</p>
+              <p class="pl-m"><span class="r loc"><i>🚉</i><span>阪神「大阪難波」站步行约 12 分，在道顿堀川北岸</span></span><span class="r"><i>🕘</i><span>每天 11:00 开到次日清晨，去年 12/31 照常营业</span></span><span class="r"><i>💴</i><span>招牌大判きつね乌冬 ¥980，面加到 3 份同价；带好现金</span></span></p>
             </div><a class="go" href="https://www.google.com/maps/dir/?api=1&amp;travelmode=transit&amp;destination=つるとんたん+宗右衛門町店" target="_blank" rel="noopener">导航</a></div>
             <p>吃完步行约 16 分回酒店，早点睡。</p>
           </div></li>
@@ -803,22 +936,22 @@ footer{color:var(--muted);font-size:13px;text-align:center;padding:8px 16px 40px
         </ul>
         <p class="more">按 15:00 起飞排：</p>
         <ol class="tl">
-          <li><time>08:00</time><div class="c">便利店买早餐；退房，箱子寄存在酒店前台</div></li>
+          <li><time>08:00</time><div class="c"><p class="lead">便利店买早餐、退房</p><p class="more">箱子寄存在酒店前台</p></div></li>
           <li><time>09:00–10:00</time><div class="c">
             <div class="pl"><div class="pl-b">
               <p class="pl-h"><b>初诣：难波八阪神社</b><button type="button" class="jp" data-addr="大阪府大阪市浪速区&#8203;元町2-9-19">難波八阪神社</button></p>
-              <p class="pl-m">🚉 地铁なんば站步行约 6 分，从酒店走约 10 分 · 🕘 元旦白天开放，免费 · 狮子头造型的舞台很出片，人多就远观</p>
+              <p class="pl-m"><span class="r loc"><i>🚉</i><span>地铁なんば站步行约 6 分，从酒店走约 10 分</span></span><span class="r"><i>🕘</i><span>元旦白天开放，免费</span></span><span class="r"><i>📷</i><span>狮子头造型的舞台很出片，人多就远观</span></span></p>
             </div><a class="go" href="https://www.google.com/maps/dir/?api=1&amp;travelmode=transit&amp;destination=難波八阪神社" target="_blank" rel="noopener">导航</a></div>
           </div></li>
-          <li><time>10:30</time><div class="c">回酒店取箱子，步行约 10 分到南海なんば站</div></li>
+          <li class="mv" data-i="🚶"><time>10:30</time><div class="c"><p class="lead">回酒店取箱子</p><p class="more">步行约 10 分到南海なんば站</p></div></li>
           <li><time>11:00</time><div class="c">
             <div class="pl"><div class="pl-b">
               <p class="pl-h"><b>南海难波站 → 关西机场</b><button type="button" class="jp">南海なんば駅</button></p>
-              <p class="pl-m">🚃 空港急行约 44 分 · ¥970 · 不用订座<span class="tag ic">刷IC</span></p>
+              <p class="pl-m"><span class="r loc"><i>🚃</i><span>空港急行约 44 分 · ¥970 · 不用订座<span class="tag ic">刷IC</span></span></span></p>
             </div><a class="go" href="https://www.google.com/maps/dir/?api=1&amp;travelmode=transit&amp;destination=南海なんば駅" target="_blank" rel="noopener">导航</a></div>
           </div></li>
-          <li><time>12:00</time><div class="c">到关西机场：① 先去海关自助机做免税品带出确认（要托运的必须在托运前办）② 再值机、托运、安检、出境</div></li>
-          <li><time>候机</time><div class="c">免税店可以补买巧克力、饼干等伴手礼</div></li>
+          <li><time>12:00</time><div class="c"><p class="lead">到关西机场</p><p class="more">① 先去海关自助机做免税品带出确认（要托运的必须在托运前办）<br>② 再值机、托运、安检、出境</p></div></li>
+          <li><time>候机</time><div class="c"><p class="lead">免税店可以补买巧克力、饼干等伴手礼</p></div></li>
         </ol>
       </div>
     </article>
@@ -856,7 +989,7 @@ footer{color:var(--muted);font-size:13px;text-align:center;padding:8px 16px 40px
           <li><b>红线</b>（酒店、大石公园、八音盒之森、缆车）约 9:00 起、15 分钟一班；河口湖站 → 「久保田一竹美術館」站约 21 分。年末可能按特别时刻运行，出发前查富士急官网</li>
           <li><b>富士急行线普通车</b> 12/29 河口湖 8:03 → 下吉田 8:17（忠灵塔），回程 9:59 → 10:12 · 单程 ¥310<span class="tag ic">刷IC</span></li>
           <li><b>富士天接驳巴士</b> 河口湖站前 → 富士天约 30 分：去程 11:15、回程 16:45 · 往返 ¥4,400（不卖单程，网上刷信用卡预付，不能刷 IC）<span class="tag bk">要预约</span></li>
-          <li><b>出租车</b> 酒店 → 河口湖站：约 10 分 · 约 ¥2,000–2,600 · 12/29、12/30 早上各一趟，前一晚请前台代叫</li>
+          <li><b>出租车</b> 酒店 → 河口湖站：约 10 分 · 约 ¥2,000–2,600 · 12/29、12/30 早上各一趟，入住时请前台一起约好</li>
         </ul>
       </div>
       <div class="seg os">
@@ -904,6 +1037,47 @@ footer{color:var(--muted);font-size:13px;text-align:center;padding:8px 16px 40px
       <li><div><b>カードラボ なんば店</b><span>安田ビル1F · 南海なんば站南口步行 3 分 · 平日 11:00–20:00，周末节假日 10:00–20:00</span></div><a class="go" href="https://www.google.com/maps/dir/?api=1&amp;travelmode=transit&amp;destination=カードラボ+なんば店" target="_blank" rel="noopener">导航</a></li>
     </ul>
     <p class="note">年末多数店会缩短营业时间。宝可梦中心去年 12/31 营业 10:00–18:00、1/1–1/2 休息，今年的安排 12 月公布。</p>
+  </section>
+
+  <!-- 常用日语 -->
+  <section id="ja">
+    <h2>常用日语</h2>
+    <div class="tip">
+      <p><b>给人看</b>：点一句就放大，直接给对方看。</p>
+      <p><b>打车、问路</b>：点地点卡片上的日文名，浮层里写好了「我想去这里」和地址。</p>
+      <p><b>看菜单、告示</b>：微信「扫一扫」→「翻译」，对着拍。</p>
+      <p><b>酒店前台</b>：要说的话在 <a href="#stay">住宿</a> 卡片里，点「给前台看」。</p>
+    </div>
+    <p class="idx-t">吃饭</p>
+    <ul class="phr">
+      <li><button type="button" class="jp say" data-name="中国語か&#8203;英語の&#8203;メニューは&#8203;ありますか？"><b>有中文或英文菜单吗？</b><span lang="ja">中国語か英語のメニューはありますか？</span></button></li>
+      <li><button type="button" class="jp say" data-name="これを&#8203;ください。"><b>我要这个（指着菜单）</b><span lang="ja">これをください。</span></button></li>
+      <li><button type="button" class="jp say" data-name="お会計を&#8203;お願いします。"><b>买单</b><span lang="ja">お会計をお願いします。</span></button></li>
+    </ul>
+    <p class="idx-t">付款、购物</p>
+    <ul class="phr">
+      <li><button type="button" class="jp say" data-name="カードで&#8203;払えますか？"><b>能刷卡吗？</b><span lang="ja">カードで払えますか？</span></button></li>
+      <li><button type="button" class="jp say" data-name="Alipayか&#8203;WeChat Payは&#8203;使えますか？"><b>能用支付宝或微信支付吗？</b><span lang="ja">AlipayかWeChat Payは使えますか？</span></button></li>
+      <li><button type="button" class="jp say" data-name="免税&#8203;できますか？&#8203;パスポートは&#8203;あります。"><b>能免税吗？（我带了护照）</b><span lang="ja">免税できますか？パスポートはあります。</span></button></li>
+    </ul>
+    <p class="idx-t">卡店</p>
+    <ul class="phr">
+      <li><button type="button" class="jp say" data-name="ショーケースの&#8203;このカードを&#8203;見せてください。"><b>想看展柜里的这张卡</b><span lang="ja">ショーケースのこのカードを見せてください。</span></button></li>
+      <li><button type="button" class="jp say" data-name="このカードは&#8203;ありますか？"><b>有这张卡吗？（给店员看图）</b><span lang="ja">このカードはありますか？</span></button></li>
+    </ul>
+    <p class="idx-t">滑雪</p>
+    <ul class="phr">
+      <li><button type="button" class="jp say" data-name="スキー3点セットと&#8203;ウェア上下を、&#8203;半日で&#8203;借りたいです。"><b>租双板三件套和雪服（半天）</b><span lang="ja">スキー3点セットとウェア上下を、半日で借りたいです。</span></button></li>
+    </ul>
+    <p class="idx-t">问路、求助</p>
+    <ul class="phr">
+      <li><button type="button" class="jp say" data-name="トイレは&#8203;どこですか？"><b>厕所在哪里？</b><span lang="ja">トイレはどこですか？</span></button></li>
+      <li><button type="button" class="jp say" data-name="中国語を&#8203;話せる人は&#8203;いますか？"><b>有会说中文的人吗？</b><span lang="ja">中国語を話せる人はいますか？</span></button></li>
+      <li><button type="button" class="jp say" data-name="気分が&#8203;悪いです。"><b>我不舒服</b><span lang="ja">気分が悪いです。</span></button></li>
+      <li><button type="button" class="jp say" data-name="救急車を&#8203;呼んでください！"><b>请叫救护车！</b><span lang="ja">救急車を呼んでください！</span></button></li>
+      <li><button type="button" class="jp say" data-name="パスポートを&#8203;なくしました。"><b>我的护照丢了</b><span lang="ja">パスポートをなくしました。</span></button></li>
+      <li><button type="button" class="jp say" data-name="財布を&#8203;なくしました。"><b>我的钱包丢了</b><span lang="ja">財布をなくしました。</span></button></li>
+    </ul>
   </section>
 
   <!-- 应急 -->
@@ -996,9 +1170,14 @@ footer{color:var(--muted);font-size:13px;text-align:center;padding:8px 16px 40px
     var done = boxes.filter(function (b) { return b.checked; }).length;
     $('#ck-text').textContent = '已完成 ' + done + ' / ' + boxes.length;
     $('#ck-bar').style.width = (done / boxes.length * 100) + '%';
-    $$('.sale[data-ck]').forEach(function (s) {
-      var b = document.getElementById(s.getAttribute('data-ck'));
-      s.classList.toggle('done', !!(b && b.checked));
+    $$('[data-ck]').forEach(function (s) {
+      var b = document.getElementById(s.getAttribute('data-ck')), ok = !!(b && b.checked);
+      if (s.classList.contains('hk')) {
+        s.className = 'hk ' + (ok ? 'ok' : 'todo');
+        s.textContent = ok ? '✓ 已预订' : '待预订 →';
+      } else {
+        s.classList.toggle('done', ok);
+      }
     });
     tick();
   }
@@ -1037,6 +1216,8 @@ footer{color:var(--muted);font-size:13px;text-align:center;padding:8px 16px 40px
   if (idx >= 0) {
     var id = 'd' + (idx + 1);
     document.getElementById(id).classList.add('today');
+    var stay = ['tk', 'tk', 'fj', 'fj', 'os', 'os'][idx];
+    if (stay) document.getElementById('stay-' + stay).classList.add('tonight');
     $$('a[href="#' + id + '"]').forEach(function (a) {
       a.classList.add('today');
       if (a.parentNode.parentNode.classList.contains('ov')) a.parentNode.classList.add('today');
@@ -1097,6 +1278,7 @@ footer{color:var(--muted);font-size:13px;text-align:center;padding:8px 16px 40px
     var pl = b.closest('.pl'), go = pl ? $('.go', pl) : null, g = $('#show-go');
     if (go) { g.href = go.href; g.hidden = false; } else { g.hidden = true; }
     box.hidden = false;
+    $('.show-ask').hidden = b.classList.contains('say');
     fit($('#show-jp'), b.getAttribute('data-name') || b.textContent);
     fit($('#show-addr'), b.getAttribute('data-addr') || '');
   });
