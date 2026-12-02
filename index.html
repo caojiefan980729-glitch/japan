@@ -300,8 +300,8 @@ footer{color:var(--muted);font-size:13px;text-align:center;padding:8px 16px 40px
 .phr .jp span{grid-column:2;font-size:13.5px;line-height:1.45;color:var(--muted)}
 .phr .jp:active{background:var(--soft)}
 #ja .tip p{margin:3px 0}
-.hotel-do .say{margin:2px 0 0 4px;padding:2px 9px 2px 3px;font-size:13px}
-@media print{.hotel-do .say{display:none}}
+.hotel-do .say,.tl .say{margin:2px 0 0 4px;padding:2px 9px 2px 3px;font-size:13px}
+@media print{.hotel-do .say,.tl .say{display:none}}
 
 @media (max-width:520px){
   body{font-size:15px}
@@ -334,7 +334,7 @@ footer{color:var(--muted);font-size:13px;text-align:center;padding:8px 16px 40px
   <div class="wrap">
     <p class="kicker">2026.12.26（六）– 2027.1.1（五）· 7天6晚</p>
     <h1>东京 · 河口湖 · 大阪USJ</h1>
-    <p class="sub">常规观光＋富士山拍摄＋滑雪＋宝可梦卡牌探店 · 开口程：上海→羽田｜关西→上海</p>
+    <p class="sub">常规观光＋富士山拍摄＋滑雪＋宝可梦卡牌探店 · 开口程：上海→成田｜关西→上海</p>
     <div class="route">
       <span class="stop">上海</span><span class="arr">✈</span>
       <a class="stop tk" href="#stay-tk">新宿 <small>2晚</small></a><span class="arr">→</span>
@@ -344,7 +344,7 @@ footer{color:var(--muted);font-size:13px;text-align:center;padding:8px 16px 40px
     </div>
     <div class="hero-foot">
       <a class="status" id="status" href="#booking" hidden></a>
-      <span class="tz">🕐 全文为日本时间（比北京快1小时）</span>
+      <span class="tz">🕐 全文为日本时间（比北京快1小时）<br>💴 价格已折成人民币（100 日元 ≈ 4.18 元）</span>
     </div>
   </div>
 </header>
@@ -375,7 +375,7 @@ footer{color:var(--muted);font-size:13px;text-align:center;padding:8px 16px 40px
   <section id="overview">
     <h2>全程一览</h2>
     <ol class="ov">
-      <li><a href="#d1"><span class="d">D1</span><span class="dt">12/26 周六 · 东京</span><span class="sm">✈ 抵达羽田；新宿卡店、都厅夜景</span><span class="st">🏨 新宿</span></a></li>
+      <li><a href="#d1"><span class="d">D1</span><span class="dt">12/26 周六 · 东京</span><span class="sm">✈ 抵达成田；新宿卡店、都厅夜景</span><span class="st">🏨 新宿</span></a></li>
       <li><a href="#d2"><span class="d">D2</span><span class="dt">12/27 周日 · 东京</span><span class="sm">秋叶原卡店 → 原宿 → 涩谷SKY日落 → 宝可梦中心</span><span class="st">🏨 新宿</span></a></li>
       <li class="fj"><a href="#d3"><span class="d">D3</span><span class="dt">12/28 周一 · 河口湖</span><span class="sm">🚆 富士回游 7:30；大石公园、八音盒之森、缆车</span><span class="st">🏨 河口湖</span></a></li>
       <li class="fj"><a href="#d4"><span class="d">D4</span><span class="dt">12/29 周二 · 河口湖</span><span class="sm">日出 → 忠灵塔 → 🎿 下午滑雪</span><span class="st">🏨 河口湖</span></a></li>
@@ -402,16 +402,16 @@ footer{color:var(--muted);font-size:13px;text-align:center;padding:8px 16px 40px
     </div>
     <div class="prog"><span id="ck-text"></span><div class="bar"><i id="ck-bar"></i></div></div>
     <ul class="checklist">
-      <li><input type="checkbox" id="b1"><label for="b1"><span class="t">机票、电子签证、旅行险、Visit Japan Web</span><span class="badge now">现在</span></label><p class="n">Visit Japan Web 提前填好入境和海关信息，生成二维码：<a href="https://www.vjw.digital.go.jp/" target="_blank" rel="noopener">vjw.digital.go.jp</a></p></li>
-      <li><input type="checkbox" id="b11"><label for="b11"><span class="t">新宿 Kadoya Hotel（12/26、12/27 两晚）</span><span class="badge now">现在</span></label><p class="n">订不含餐（素泊まり）的双床房（ツイン），11/30 查两晚一间约 ¥63,500；JR 新宿站西口步行 3 分，见 <a href="#stay-tk">住宿</a></p></li>
-      <li><input type="checkbox" id="b3"><label for="b3"><span class="t">河口湖 秀峰阁湖月（12/28、12/29 两晚）</span><span class="badge now">现在</span></label><p class="n">订富士山景和室（富士山＋河口湖側）的一泊二食，含晚餐和早餐（当地餐馆关门早，年末还有店休息）；11/30 查每晚一间 ¥57,200，见 <a href="#stay-fj">住宿</a></p></li>
-      <li><input type="checkbox" id="b4"><label for="b4"><span class="t">大阪 APA 酒店〈难波站前塔〉（12/30、12/31 两晚）</span><span class="badge now">现在</span></label><p class="n">订素泊まり的「スタンダードルーム（2名利用）」：11㎡、一张大床；11/30 查两晚一间约 ¥44,300。宅急便的箱子寄到这里，见 <a href="#stay-os">住宿</a></p></li>
+      <li><input type="checkbox" id="b1"><label for="b1"><span class="t">机票、电子签证、旅行险、Visit Japan Web</span><span class="badge now">现在</span></label><p class="n">去程订东航 MU523：北京时间 9:10 从浦东 T1 起飞，日本时间 12:50 到成田 T2。Visit Japan Web 提前填好入境和海关信息，生成二维码：<a href="https://www.vjw.digital.go.jp/" target="_blank" rel="noopener">vjw.digital.go.jp</a></p></li>
+      <li><input type="checkbox" id="b11"><label for="b11"><span class="t">新宿 Kadoya Hotel（12/26、12/27 两晚）</span><span class="badge now">现在</span></label><p class="n">订不含餐（素泊まり）的双床房（ツイン），11/30 查两晚一间约 2,650 元；JR 新宿站西口步行 3 分，见 <a href="#stay-tk">住宿</a></p></li>
+      <li><input type="checkbox" id="b3"><label for="b3"><span class="t">河口湖 秀峰阁湖月（12/28、12/29 两晚）</span><span class="badge now">现在</span></label><p class="n">订富士山景和室（富士山＋河口湖側）的一泊二食，含晚餐和早餐（当地餐馆关门早，年末还有店休息）；11/30 查每晚一间 2,390 元，见 <a href="#stay-fj">住宿</a></p></li>
+      <li><input type="checkbox" id="b4"><label for="b4"><span class="t">大阪 APA 酒店〈难波站前塔〉（12/30、12/31 两晚）</span><span class="badge now">现在</span></label><p class="n">订素泊まり的「スタンダードルーム（2名利用）」：11㎡、一张大床；11/30 查两晚一间约 1,850 元。宅急便的箱子寄到这里，见 <a href="#stay-os">住宿</a></p></li>
       <li><input type="checkbox" id="b2"><label for="b2"><span class="t">USJ 1 日券＋Express 4（12/31）</span><span class="badge now">已开售，越早越好</span></label><p class="n">1 日券（Studio Pass）12/31 玩到 17:00。Express 买含「超级任天堂世界区域入场确约」的「4」，热门日子会卖光，见 <a href="#d6">D6</a></p></li>
-      <li><input type="checkbox" id="b5"><label for="b5"><span class="t">富士回游 3号（12/28 新宿 7:30 → 河口湖）</span><span class="badge date" data-t="2026-11-28T10:00:00+09:00">11/28 10:00 开售</span></label><p class="n">在 <a href="https://www.eki-net.com/" target="_blank" rel="noopener">えきねっと</a> 订，网上无票 ¥4,100，全车指定</p></li>
-      <li><input type="checkbox" id="b6"><label for="b6"><span class="t">新干线 Nozomi 29 号（12/30 东京 11:30 → 新大阪 14:00）</span><span class="badge date" data-t="2026-11-30T10:00:00+09:00">11/30 10:00 开售</span></label><p class="n">在 <a href="https://smart-ex.jp/" target="_blank" rel="noopener">SmartEX</a> 订，指定席 ¥14,920。不从新宿发车；12/25–1/5 全车指定</p></li>
-      <li><input type="checkbox" id="b7"><label for="b7"><span class="t">河口湖站 → 东京站 高速巴士（12/30 8:30 发车）</span><span class="badge now">尽早</span></label><p class="n">在 <a href="https://www.highwaybus.com/" target="_blank" rel="noopener">highwaybus.com</a> 订，网上付款 ¥2,250，10:27 到东京站日本桥口</p></li>
-      <li><input type="checkbox" id="b12"><label for="b12"><span class="t">富士天滑雪接驳巴士（12/29 河口湖站 11:15 发车）</span><span class="badge date" data-t="2026-12-01T00:00:00+09:00">12/1 起可订</span></label><p class="n">在 <a href="https://fujikanko-travel.rezio.shop/ja-JP/product/FK42401" target="_blank" rel="noopener">富士観光トラベル</a> 订，往返 ¥4,400（4 岁起同价，不卖单程），只能刷信用卡预付，当天 8:30 截止；回程班次当天报到时再选。取消：前 2 天扣 20%、前 1 天扣 50%、当天全扣</p></li>
-      <li><input type="checkbox" id="b8"><label for="b8"><span class="t">涩谷SKY 12/27 日落档（15:40 入场）</span><span class="badge date" data-t="2026-12-13T00:00:00+09:00">12/13 0:00 开售</span></label><p class="n">开售当天就可能卖光。15:00 后入场网购 ¥3,400，到前一天都能免费取消；没抢到就在前一天和当天刷退票。11/19 起海外游客要在专门的购票页买票，入场出示护照</p></li>
+      <li><input type="checkbox" id="b5"><label for="b5"><span class="t">富士回游 3号（12/28 新宿 7:30 → 河口湖）</span><span class="badge date" data-t="2026-11-28T10:00:00+09:00">11/28 10:00 开售</span></label><p class="n">在 <a href="https://www.eki-net.com/" target="_blank" rel="noopener">えきねっと</a> 订，网上无票 171 元，全车指定</p></li>
+      <li><input type="checkbox" id="b6"><label for="b6"><span class="t">新干线 Nozomi 29 号（12/30 东京 11:30 → 新大阪 14:00）</span><span class="badge date" data-t="2026-11-30T10:00:00+09:00">11/30 10:00 开售</span></label><p class="n">在 <a href="https://smart-ex.jp/" target="_blank" rel="noopener">SmartEX</a> 订，指定席 624 元。不从新宿发车；12/25–1/5 全车指定</p></li>
+      <li><input type="checkbox" id="b7"><label for="b7"><span class="t">河口湖站 → 东京站 高速巴士（12/30 8:30 发车）</span><span class="badge now">尽早</span></label><p class="n">在 <a href="https://www.highwaybus.com/" target="_blank" rel="noopener">highwaybus.com</a> 订，网上付款 94 元，10:27 到东京站日本桥口</p></li>
+      <li><input type="checkbox" id="b12"><label for="b12"><span class="t">富士天滑雪接驳巴士（12/29 河口湖站 11:15 发车）</span><span class="badge date" data-t="2026-12-01T00:00:00+09:00">12/1 起可订</span></label><p class="n">在 <a href="https://fujikanko-travel.rezio.shop/ja-JP/product/FK42401" target="_blank" rel="noopener">富士観光トラベル</a> 订，往返 184 元（4 岁起同价，不卖单程），只能刷信用卡预付，当天 8:30 截止；回程班次当天报到时再选。取消：前 2 天扣 20%、前 1 天扣 50%、当天全扣</p></li>
+      <li><input type="checkbox" id="b8"><label for="b8"><span class="t">涩谷SKY 12/27 日落档（15:40 入场）</span><span class="badge date" data-t="2026-12-13T00:00:00+09:00">12/13 0:00 开售</span></label><p class="n">开售当天就可能卖光。15:00 后入场网购 142 元，到前一天都能免费取消；没抢到就在前一天和当天刷退票。11/19 起海外游客要在专门的购票页买票，入场出示护照</p></li>
       <li><input type="checkbox" id="b9"><label for="b9"><span class="t">日本上网卡（实体卡）</span><span class="badge">12/20 前下单</span></label><p class="n">国内手机卡出境漫游，流量走国内网络，打不开 Google 地图，页面上的导航按钮全靠这张卡。国行手机大多不支持 eSIM，所以买实体卡：淘宝搜「日本 流量卡 Docomo 7天」，东京、河口湖、大阪全覆盖。落地后插进手机的第二个卡位，「移动数据」切到这张卡；国内卡留着收验证码。</p></li>
           </ul>
     <p class="hint">勾选状态保存在这台设备的浏览器里，勾完的项目会自动收起说明。</p>
@@ -443,18 +443,18 @@ footer{color:var(--muted);font-size:13px;text-align:center;padding:8px 16px 40px
       <div class="in">
         <p class="bud-t">日本境内（人均）</p>
         <ul class="bud">
-          <li><span>住宿 6 晚</span><b>¥111,100</b><small>新宿 Kadoya ¥31,800、河口湖秀峰阁湖月 ¥57,200（含两晚晚餐和早餐）、大阪 APA ¥22,100；两人一间分摊</small></li>
-          <li><span>交通</span><b>¥29,500–30,400</b><small>新干线 SmartEX ¥14,920；富士回游、高速巴士、周游巴士 2 日券、富士急，河口湖打车 2 趟（两人分摊），机场、市内电车、南海空港急行</small></li>
-          <li><span>餐饮</span><b>¥18,000–27,000</b><small>河口湖两晚的晚餐、早餐含在住宿里；其余约 13 顿按攻略里定的店算，早餐买便利店，加零食饮料</small></li>
-          <li><span>USJ</span><b>¥25,700–31,700</b><small>1 日券 ¥10,900、Express 4 参考价 ¥11,800–16,800、园内午饭和零食 ¥3,000–4,000</small></li>
-          <li><span>滑雪半天</span><b>¥21,300</b><small>接驳巴士、4 小时雪票、租雪具和雪服、储物柜、午饭</small></li>
-          <li><span>门票</span><b>¥6,400</b><small>涩谷SKY ¥3,400、八音盒之森 ¥1,800、全景缆车 ¥1,200</small></li>
-          <li><span>杂项</span><b>¥4,300–6,200</b><small>宅急便 1 箱、暖宝宝等</small></li>
-          <li class="sum"><span>小计</span><b>¥216,300–234,100<small>≈ 9,000–9,800 元</small></b></li>
+          <li><span>住宿 6 晚</span><b>4,640 元</b><small>新宿 Kadoya 1,330 元、河口湖秀峰阁湖月 2,390 元（含两晚晚餐和早餐）、大阪 APA 924 元；两人一间分摊</small></li>
+          <li><span>交通</span><b>1,350–1,390 元</b><small>新干线 SmartEX 624 元、成田特快 N'EX 139 元；富士回游、高速巴士、周游巴士 2 日券、富士急，河口湖打车 2 趟（两人分摊），市内电车、南海空港急行</small></li>
+          <li><span>餐饮</span><b>750–1,130 元</b><small>河口湖两晚的晚餐、早餐含在住宿里；其余约 13 顿按攻略里定的店算，早餐买便利店，加零食饮料</small></li>
+          <li><span>USJ</span><b>1,070–1,330 元</b><small>1 日券 456 元、Express 4 参考价 493–702 元、园内午饭和零食 125–167 元</small></li>
+          <li><span>滑雪半天</span><b>890 元</b><small>接驳巴士、4 小时雪票、租雪具和雪服、储物柜、午饭</small></li>
+          <li><span>门票</span><b>270 元</b><small>涩谷SKY 142 元、八音盒之森 75 元、全景缆车 50 元</small></li>
+          <li><span>杂项</span><b>180–260 元</b><small>宅急便 1 箱、暖宝宝等</small></li>
+          <li class="sum"><span>小计</span><b>9,150–9,910 元</b></li>
         </ul>
         <p class="bud-t">国内支付（人均）</p>
         <ul class="bud">
-          <li><span>机票</span><b>1,400–5,500 元</b><small>上海 → 羽田、关西 → 上海，经济舱；今冬中日航班约减一半，票价波动大</small></li>
+          <li><span>机票</span><b>1,400–5,500 元</b><small>浦东 → 成田（东航 MU523）、关西 → 上海，经济舱；今冬中日航班约减一半，票价波动大</small></li>
           <li><span>旅行险、上网卡</span><b>150–400 元</b></li>
           <li class="sum"><span>合计</span><b>约 1.1–1.6 万元</b><small>不含买卡和购物</small></li>
         </ul>
@@ -462,11 +462,11 @@ footer{color:var(--muted);font-size:13px;text-align:center;padding:8px 16px 40px
       </div>
     </details>
     <details class="fold">
-      <summary>💴 钱、支付、交通卡 <small>现金人均 5–8 万日元 · Welcome Suica</small></summary>
+      <summary>💴 钱、支付、交通卡 <small>现金人均约 2,100–3,300 元 · Welcome Suica</small></summary>
       <div class="in"><ul>
-        <li><b>现金</b>：人均 5–8 万日元，买卡另算。卡店、小居酒屋、乡下小店、神社常只收现金。7-11 的 ATM 可以用银联或 Visa 取日元。</li>
+        <li><b>现金</b>：人均约 2,100–3,300 元（ATM 上按日元取 5–8 万），买卡另算。卡店、小居酒屋、乡下小店、神社常只收现金。7-11 的 ATM 可以用银联或 Visa 取日元。</li>
         <li><b>刷卡</b>：Visa/Master 最稳；银联在大商场、药妆店可用。贴 PayPay 码的店不少也能用支付宝、微信扫码（微信只支持顾客扫店家码），街边小店仍可能不行。</li>
-        <li><b>Welcome Suica</b>：羽田 T3 车站就能买，免押金，28 天有效，余额不退（最后在便利店花掉）。东京和大阪的地铁、JR，南海电铁，富士急巴士，便利店都能刷。</li>
+        <li><b>Welcome Suica</b>：成田机场 T2 地下的 JR 空港第2ビル站就能买（Welcome Suica 售票机或 JR 东日本旅行服务中心），免押金，28 天有效，余额不退（最后在便利店花掉）。东京和大阪的地铁、JR，南海电铁，富士急巴士，便利店都能刷。</li>
       </ul></div>
     </details>
     <details class="fold">
@@ -481,7 +481,7 @@ footer{color:var(--muted);font-size:13px;text-align:center;padding:8px 16px 40px
       <summary>🧳 行李与海关 <small>肉制品一律不能带入日本</small></summary>
       <div class="in"><ul>
         <li>随身液体单瓶 ≤100ml，装进透明密封袋；充电宝只能随身带。</li>
-        <li><b>禁止带入日本</b>：新鲜水果、蔬菜；<b>所有肉制品</b>（肉干、香肠、火腿、肉松、带肉馅的点心和月饼等），查到会没收，还可能被处罚。现金超过 100 万日元等值要申报。</li>
+        <li><b>禁止带入日本</b>：新鲜水果、蔬菜；<b>所有肉制品</b>（肉干、香肠、火腿、肉松、带肉馅的点心和月饼等），查到会没收，还可能被处罚。现金超过约 4.2 万元（100 万日元）要申报。</li>
         <li><b>回国</b>：禁止带回新鲜水果、生肉、活体动植物。境外买的自用物品（含卡牌）总值超过 5000 元人民币要走红色通道，超出部分征税，<b>不可分割的单件按全价征税</b>（比如单张超 5000 元的评级卡）。人民币超 2 万元或外币超 5000 美元要申报；12 度以上的酒 1.5 升、香烟 400 支以内免税。</li>
         <li>卡牌保留每一张小票；整盒整箱或大量同款，可能被认定为非自用。</li>
       </ul></div>
@@ -490,7 +490,7 @@ footer{color:var(--muted);font-size:13px;text-align:center;padding:8px 16px 40px
       <summary>📦 大行李寄到大阪 <small>12/27 早上出门前交给新宿酒店前台</small></summary>
       <div class="in"><ul>
         <li>12/26 晚上收好箱子，河口湖两晚的换洗衣物和滑雪手套、帽子装进小包；12/27 早上交给前台办宅急便，一般当天就会被收走。关东到关西通常隔天到，年末物流量大，这样留足 3 天。河口湖两晚和坐新干线都只背小包。</li>
-        <li>收件地址填大阪 APA 酒店（点日文名可放大、复制）：<button type="button" class="jp" data-addr="〒556-0017 大阪府大阪市浪速区&#8203;湊町1-2-13">アパホテル＆リゾート&#8203;〈大阪なんば&#8203;駅前タワー〉</button>；收件人写预约人姓名，旁边注明「12/30 宿泊」。订好酒店后先发邮件跟酒店确认能代收。费用按尺寸算，东京寄大阪 140 尺寸约 ¥2,780、160 尺寸约 ¥3,160，以前台报价为准。</li>
+        <li>收件地址填大阪 APA 酒店（点日文名可放大、复制）：<button type="button" class="jp" data-addr="〒556-0017 大阪府大阪市浪速区&#8203;湊町1-2-13">アパホテル＆リゾート&#8203;〈大阪なんば&#8203;駅前タワー〉</button>；收件人写预约人姓名，旁边注明「12/30 宿泊」。订好酒店后先发邮件跟酒店确认能代收。费用按尺寸算，东京寄大阪 140 尺寸约 116 元、160 尺寸约 132 元，以前台报价为准。</li>
       </ul></div>
     </details>
     <details class="fold">
@@ -524,7 +524,7 @@ footer{color:var(--muted);font-size:13px;text-align:center;padding:8px 16px 40px
         <div class="hotel-body">
           <div class="pl"><div class="pl-b">
             <p class="pl-h"><b>Kadoya Hotel</b><button type="button" class="jp" data-addr="〒160-0023 東京都新宿区&#8203;西新宿1-23-1">かどやホテル</button></p>
-            <p class="pl-m"><span class="r loc"><i>🚉</i><span>JR 新宿站西口步行约 3 分</span></span><span class="r"><i>🕒</i><span>15:00 入住、11:00 退房</span></span><span class="r"><i>☎</i><span><a href="tel:+81-3-3346-2561">03-3346-2561</a></span></span><span class="r"><i>🛏️</i><span>不含餐（素泊まり）的双床房（ツイン），两晚一间约 ¥63,500（11/30 价）</span></span></p>
+            <p class="pl-m"><span class="r loc"><i>🚉</i><span>JR 新宿站西口步行约 3 分</span></span><span class="r"><i>🕒</i><span>15:00 入住、11:00 退房</span></span><span class="r"><i>☎</i><span><a href="tel:+81-3-3346-2561">03-3346-2561</a></span></span><span class="r"><i>🛏️</i><span>不含餐（素泊まり）的双床房（ツイン），两晚一间约 2,650 元（11/30 价）</span></span></p>
           </div><a class="go" href="https://www.google.com/maps/dir/?api=1&amp;travelmode=transit&amp;destination=かどやホテル+西新宿" target="_blank" rel="noopener">导航</a></div>
           <ul class="hotel-do">
             <li>12/27 早上出门前把大行李交给前台办宅急便，寄到大阪 APA（<a href="#ship">怎么寄</a>）<button type="button" class="jp say" data-name="この&#8203;スーツケースを、&#8203;宅急便で&#8203;大阪の&#8203;ホテルへ&#8203;送りたいです。">给前台看</button></li>
@@ -540,12 +540,12 @@ footer{color:var(--muted);font-size:13px;text-align:center;padding:8px 16px 40px
         <div class="hotel-body">
           <div class="pl"><div class="pl-b">
             <p class="pl-h"><b>秀峰阁湖月</b><button type="button" class="jp" data-addr="〒401-0304 山梨県南都留郡&#8203;富士河口湖町河口2312">秀峰閣湖月</button></p>
-            <p class="pl-m"><span class="r loc"><i>🚏</i><span>红线「久保田一竹美術館」站下车即到，河口湖站坐红线约 21 分</span></span><span class="r"><i>🕒</i><span>15:00 入住、10:00 退房</span></span><span class="r"><i>☎</i><span><a href="tel:+81-555-76-8888">0555-76-8888</a></span></span><span class="r"><i>🛏️</i><span>富士山景和室（富士山＋河口湖側）一泊二食，含晚餐和早餐，每晚一间 ¥57,200（11/30 价）</span></span></p>
+            <p class="pl-m"><span class="r loc"><i>🚏</i><span>红线「久保田一竹美術館」站下车即到，河口湖站坐红线约 21 分</span></span><span class="r"><i>🕒</i><span>15:00 入住、10:00 退房</span></span><span class="r"><i>☎</i><span><a href="tel:+81-555-76-8888">0555-76-8888</a></span></span><span class="r"><i>🛏️</i><span>富士山景和室（富士山＋河口湖側）一泊二食，含晚餐和早餐，每晚一间 2,390 元（11/30 价）</span></span></p>
           </div><a class="go" href="https://www.google.com/maps/dir/?api=1&amp;travelmode=transit&amp;destination=秀峰閣湖月" target="_blank" rel="noopener">导航</a></div>
           <ul class="hotel-do">
             <li>12/28 上午 10:06 到，先把背包寄存在前台（15:00 后才能入住）<button type="button" class="jp say" data-name="荷物を&#8203;預かって&#8203;いただけますか？&#8203;夕方に&#8203;チェックインします。">给前台看</button></li>
             <li>两晚的晚餐都在房间吃，<b>19:00 前回到酒店</b></li>
-            <li>入住时请前台约好：早餐最早一档（7:00）；去河口湖站的出租车 12/29 7:40、12/30 7:50（约 10 分，¥2,000–2,600）<button type="button" class="jp say" data-name="朝食は&#8203;一番早い時間で&#8203;お願いします。&#8203;河口湖駅までの&#8203;タクシーを、&#8203;29日は&#8203;朝7時40分、&#8203;30日は&#8203;朝7時50分に&#8203;予約して&#8203;いただけますか？">给前台看</button></li>
+            <li>入住时请前台约好：早餐最早一档（7:00）；去河口湖站的出租车 12/29 7:40、12/30 7:50（约 10 分，84–109 元）<button type="button" class="jp say" data-name="朝食は&#8203;一番早い時間で&#8203;お願いします。&#8203;河口湖駅までの&#8203;タクシーを、&#8203;29日は&#8203;朝7時40分、&#8203;30日は&#8203;朝7時50分に&#8203;予約して&#8203;いただけますか？">给前台看</button></li>
           </ul>
         </div>
       </article>
@@ -557,7 +557,7 @@ footer{color:var(--muted);font-size:13px;text-align:center;padding:8px 16px 40px
         <div class="hotel-body">
           <div class="pl"><div class="pl-b">
             <p class="pl-h"><b>APA 酒店〈难波站前塔〉</b><button type="button" class="jp" data-addr="〒556-0017 大阪府大阪市浪速区&#8203;湊町1-2-13">アパホテル＆リゾート&#8203;〈大阪なんば&#8203;駅前タワー〉</button></p>
-            <p class="pl-m"><span class="r loc"><i>🚉</i><span>地铁なんば站 30 号出口步行约 2 分</span></span><span class="r"><i>🕒</i><span>15:00 入住、10:00 退房</span></span><span class="r"><i>☎</i><span><a href="tel:+81-570-010-711">0570-010-711</a>（0570 号码，境外手机号可能打不通）</span></span><span class="r"><i>🛏️</i><span>不含餐（素泊まり）的「スタンダードルーム（2名利用）」，11㎡、一张大床，两晚一间约 ¥44,300（11/30 价）</span></span></p>
+            <p class="pl-m"><span class="r loc"><i>🚉</i><span>地铁なんば站 30 号出口步行约 2 分</span></span><span class="r"><i>🕒</i><span>15:00 入住、10:00 退房</span></span><span class="r"><i>☎</i><span><a href="tel:+81-570-010-711">0570-010-711</a>（0570 号码，境外手机号可能打不通）</span></span><span class="r"><i>🛏️</i><span>不含餐（素泊まり）的「スタンダードルーム（2名利用）」，11㎡、一张大床，两晚一间约 1,850 元（11/30 价）</span></span></p>
           </div><a class="go" href="https://www.google.com/maps/dir/?api=1&amp;travelmode=transit&amp;destination=アパホテル＆リゾート大阪なんば駅前タワー" target="_blank" rel="noopener">导航</a></div>
           <ul class="hotel-do">
             <li>12/30 入住时在前台确认宅急便寄来的箱子到了<button type="button" class="jp say" data-name="宅急便で&#8203;送った&#8203;スーツケースは&#8203;届いていますか？">给前台看</button></li>
@@ -575,7 +575,7 @@ footer{color:var(--muted);font-size:13px;text-align:center;padding:8px 16px 40px
     <article class="day" id="d1">
       <header class="day-head">
         <div class="day-no">D1</div>
-        <div><div class="day-date">12/26 周六 · 东京</div><h3>抵达羽田 → 新宿</h3></div>
+        <div><div class="day-date">12/26 周六 · 东京</div><h3>抵达成田 → 新宿</h3></div>
       </header>
       <div class="day-body">
         <ul class="keys">
@@ -584,9 +584,9 @@ footer{color:var(--muted);font-size:13px;text-align:center;padding:8px 16px 40px
           <li><i>⏰</i><span>都厅南展望室 21:30 停止入场</span></li>
         </ul>
         <ol class="tl">
-          <li class="mv" data-i="✈️"><time>上午</time><div class="c"><p class="lead">上海 → 羽田</p><p class="more">飞行约 2.5–3 小时</p></div></li>
-          <li class="mv" data-i="🚃"><time>下午</time><div class="c"><p class="lead">羽田机场 → 新宿</p><p class="more">入境 → 取行李 → 在 T3 车站买 Welcome Suica → 京急到品川换 JR 山手线到新宿，约 1 小时，IC 约 ¥580（见<a href="#transport">交通</a>）</p></div></li>
-          <li><time>15:30</time><div class="c">
+          <li class="mv" data-i="✈️"><time>12:50</time><div class="c"><p class="lead">浦东 T1 → 成田 T2</p><p class="more">东航 MU523，北京时间 9:10 起飞（6:40 前到浦东 T1 值机），12:50 落地</p></div></li>
+          <li class="mv" data-i="🚃"><time>14:00</time><div class="c"><p class="lead">成田机场 → 新宿</p><p class="more">入境、取行李后下到 B1 的 JR 空港第2ビル站：买 Welcome Suica 和 N'EX 到新宿的车票（售票机有中文）→ N'EX 直达新宿约 1 小时 25 分，139 元；列车在东京站分开，按票上的车厢坐（见<a href="#transport">交通</a>）<button type="button" class="jp say" data-name="新宿までの&#8203;成田エクスプレスの&#8203;指定席を、&#8203;一番早い&#8203;電車で&#8203;お願いします。">给售票员看</button></p></div></li>
+          <li><time>16:30</time><div class="c">
             <div class="pl"><div class="pl-b">
               <p class="pl-h"><b>入住 Kadoya Hotel</b><button type="button" class="jp" data-addr="東京都新宿区&#8203;西新宿1-23-1">かどやホテル</button></p>
               <p class="pl-m"><span class="r loc"><i>🚉</i><span>JR 新宿站西口步行约 3 分</span></span><span class="r"><i>🕒</i><span>15:00 入住、11:00 退房</span></span></p>
@@ -606,7 +606,7 @@ footer{color:var(--muted);font-size:13px;text-align:center;padding:8px 16px 40px
           <li><time>19:00</time><div class="c">
             <div class="pl"><div class="pl-b">
               <p class="pl-h"><b>晚餐：回忆横丁 第二宝来家</b><button type="button" class="jp" data-addr="東京都新宿区&#8203;西新宿1-2-5">思い出横丁 第二宝来家</button></p>
-              <p class="pl-m"><span class="r loc"><i>🚉</i><span>JR 新宿站西口出来就到</span></span><span class="r"><i>🕘</i><span>周六 14:30–23:00（22:30 最后点餐）</span></span><span class="r"><i>💴</i><span>炭火烤杂碎串（もつ焼），店家配 5 串 ¥880；只收现金或 PayPay</span></span></p>
+              <p class="pl-m"><span class="r loc"><i>🚉</i><span>JR 新宿站西口出来就到</span></span><span class="r"><i>🕘</i><span>周六 14:30–23:00（22:30 最后点餐）</span></span><span class="r"><i>💴</i><span>炭火烤杂碎串（もつ焼），店家配 5 串 37 元；只收现金或 PayPay</span></span></p>
             </div><a class="go" href="https://www.google.com/maps/dir/?api=1&amp;travelmode=transit&amp;destination=第二宝来家+思い出横丁" target="_blank" rel="noopener">导航</a></div>
           </div></li>
           <li><time>20:40</time><div class="c">
@@ -647,7 +647,7 @@ footer{color:var(--muted);font-size:13px;text-align:center;padding:8px 16px 40px
             </div><a class="go" href="https://www.google.com/maps/dir/?api=1&amp;travelmode=transit&amp;destination=カードラボ+秋葉原ラジオ会館本店" target="_blank" rel="noopener">导航</a></div>
             <div class="pl"><div class="pl-b">
               <p class="pl-h"><b>11:30 午饭：九州 Jangara 拉面 秋叶原本店</b><button type="button" class="jp" data-addr="東京都千代田区&#8203;外神田3-11-6">九州じゃんがら 秋葉原本店</button></p>
-              <p class="pl-m"><span class="r loc"><i>🚉</i><span>JR 秋叶原站电气街口步行约 6 分，吃完走 1 分到 Mandarake Complex</span></span><span class="r"><i>🕘</i><span>11:00–22:00，全年无休</span></span><span class="r"><i>💴</i><span>招牌「九州じゃんがら」约 ¥900，有中文菜单，能刷 IC、支付宝、微信</span></span></p>
+              <p class="pl-m"><span class="r loc"><i>🚉</i><span>JR 秋叶原站电气街口步行约 6 分，吃完走 1 分到 Mandarake Complex</span></span><span class="r"><i>🕘</i><span>11:00–22:00，全年无休</span></span><span class="r"><i>💴</i><span>招牌「九州じゃんがら」约 38 元，有中文菜单，能刷 IC、支付宝、微信</span></span></p>
             </div><a class="go" href="https://www.google.com/maps/dir/?api=1&amp;travelmode=transit&amp;destination=九州じゃんがら+秋葉原本店" target="_blank" rel="noopener">导航</a></div>
             <div class="pl"><div class="pl-b">
               <p class="pl-h"><b>12:00 Mandarake Complex</b><button type="button" class="jp" data-addr="東京都千代田区外神田3-11-12">まんだらけ コンプレックス</button></p>
@@ -690,7 +690,7 @@ footer{color:var(--muted);font-size:13px;text-align:center;padding:8px 16px 40px
           <li><time>19:00</time><div class="c">
             <div class="pl"><div class="pl-b">
               <p class="pl-h"><b>晚餐：魚べい 渋谷道玄坂店（寿司）</b><button type="button" class="jp" data-addr="東京都渋谷区&#8203;道玄坂2-29-11 第六セントラルビル1F">魚べい 渋谷道玄坂店</button></p>
-              <p class="pl-m"><span class="r loc"><i>🚉</i><span>从 Card Kingdom 109 旁店走过去约 3 分，JR 涩谷站八公口步行约 5 分</span></span><span class="r"><i>🕘</i><span>周日 10:30–23:00（22:30 最后点餐）</span></span><span class="r"><i>💴</i><span>每盘 ¥110 起，一人约 ¥1,500–2,000；现金或信用卡</span></span></p>
+              <p class="pl-m"><span class="r loc"><i>🚉</i><span>从 Card Kingdom 109 旁店走过去约 3 分，JR 涩谷站八公口步行约 5 分</span></span><span class="r"><i>🕘</i><span>周日 10:30–23:00（22:30 最后点餐）</span></span><span class="r"><i>💴</i><span>每盘 5 元起，一人约 63–84 元；现金或信用卡</span></span></p>
             </div><a class="go" href="https://www.google.com/maps/dir/?api=1&amp;travelmode=transit&amp;destination=魚べい+渋谷道玄坂店" target="_blank" rel="noopener">导航</a></div>
             <p>门口机器取号，叫号入座；座位上的触屏点单，能切换中文，寿司顺着轨道直接送到面前。</p>
           </div></li>
@@ -708,12 +708,12 @@ footer{color:var(--muted);font-size:13px;text-align:center;padding:8px 16px 40px
       <div class="day-body">
         <ul class="keys">
           <li><i>🎫</i><span>富士回游 3号 新宿 7:30 → 河口湖 9:28，全车指定</span></li>
-          <li><i>🎫</i><span>到站在巴士柜台买周游巴士 2 日券 ¥2,000，明天傍晚回酒店也用它</span></li>
+          <li><i>🎫</i><span>到站在巴士柜台买周游巴士 2 日券 84 元，明天傍晚回酒店也用它</span></li>
           <li><i>⏰</i><span>缆车上行末班 16:20</span></li>
           <li><i>🏨</i><span><a href="#stay-fj">秀峰阁湖月</a>：红线「久保田一竹美術館」站门口；晚餐在房间吃，19:00 前要到酒店</span></li>
         </ul>
         <ol class="tl">
-          <li class="mv" data-i="🚃"><time>07:30</time><div class="c"><p class="lead">新宿 → 河口湖</p><p class="more">JR 新宿站坐<b>富士回游 3号</b>，9:28 到河口湖；从酒店走到西口检票口约 3 分，7:10 出门 · えきねっと网上无票 ¥4,100<span class="tag bk">全车指定</span></p></div></li>
+          <li class="mv" data-i="🚃"><time>07:30</time><div class="c"><p class="lead">新宿 → 河口湖</p><p class="more">JR 新宿站坐<b>富士回游 3号</b>，9:28 到河口湖；从酒店走到西口检票口约 3 分，7:10 出门 · えきねっと网上无票 171 元<span class="tag bk">全车指定</span></p></div></li>
           <li><time>09:30</time><div class="c">
             <div class="pl"><div class="pl-b">
               <p class="pl-h"><b>河口湖站</b><button type="button" class="jp" data-addr="山梨県南都留郡&#8203;富士河口湖町船津3641">河口湖駅</button></p>
@@ -739,15 +739,15 @@ footer{color:var(--muted);font-size:13px;text-align:center;padding:8px 16px 40px
           <li><time>12:05–14:45</time><div class="c">
             <div class="pl"><div class="pl-b">
               <p class="pl-h"><b>八音盒之森</b><button type="button" class="jp" data-addr="山梨県南都留郡&#8203;富士河口湖町河口3077-20">河口湖&#8203;音楽と森の美術館</button></p>
-              <p class="pl-m"><span class="r loc"><i>🚏</i><span>红线「音楽と森の美術館」站下车即到</span></span><span class="r"><i>🕘</i><span>10:00–17:30（17:00 停止入场），12/28 照常开馆</span></span><span class="r"><i>💴</i><span>平日 ¥1,800，门口买票，能用支付宝、微信</span></span></p>
+              <p class="pl-m"><span class="r loc"><i>🚏</i><span>红线「音楽と森の美術館」站下车即到</span></span><span class="r"><i>🕘</i><span>10:00–17:30（17:00 停止入场），12/28 照常开馆</span></span><span class="r"><i>💴</i><span>平日 75 元，门口买票，能用支付宝、微信</span></span></p>
             </div><a class="go" href="https://www.google.com/maps/dir/?api=1&amp;travelmode=transit&amp;destination=河口湖音楽と森の美術館" target="_blank" rel="noopener">导航</a></div>
-            <p>进馆先去 2 楼「森のレストラン」吃午饭：奶油炖鸡（チキンストロガノフ）¥1,980；午餐 11:00–15:00（14:30 最后点餐），不收预约，一顿约 1 小时，能用支付宝、微信。吃完逛欧式庭园和八音盒展厅，拍照很出片。</p>
+            <p>进馆先去 2 楼「森のレストラン」吃午饭：奶油炖鸡（チキンストロガノフ）83 元；午餐 11:00–15:00（14:30 最后点餐），不收预约，一顿约 1 小时，能用支付宝、微信。吃完逛欧式庭园和八音盒展厅，拍照很出片。</p>
           </div></li>
           <li class="mv" data-i="🚌"><time>14:49</time><div class="c"><p class="lead">八音盒之森 → 缆车</p><p class="more">「音楽と森の美術館」站坐红线（往河口湖站方向），14:56 到「遊覧船・ロープウェイ入口」站</p></div></li>
           <li><time>15:00–16:40</time><div class="c">
             <div class="pl"><div class="pl-b">
               <p class="pl-h"><b>富士山全景缆车</b><button type="button" class="jp" data-addr="山梨県南都留郡&#8203;富士河口湖町浅川1163-1">富士山&#8203;パノラマ&#8203;ロープウェイ</button></p>
-              <p class="pl-m"><span class="r loc"><i>🚏</i><span>红线「遊覧船・ロープウェイ入口」站，河口湖站步行 10–15 分</span></span><span class="r"><i>⏰</i><span>12–2 月上行末班 16:20、下行末班 16:40</span></span><span class="r"><i>💴</i><span>往返 ¥1,200，现场买</span></span><span class="r"><i>⚠️</i><span>大风、大雪停运</span></span></p>
+              <p class="pl-m"><span class="r loc"><i>🚏</i><span>红线「遊覧船・ロープウェイ入口」站，河口湖站步行 10–15 分</span></span><span class="r"><i>⏰</i><span>12–2 月上行末班 16:20、下行末班 16:40</span></span><span class="r"><i>💴</i><span>往返 50 元，现场买</span></span><span class="r"><i>⚠️</i><span>大风、大雪停运</span></span></p>
             </div><a class="go" href="https://www.google.com/maps/dir/?api=1&amp;travelmode=transit&amp;destination=富士山パノラマロープウェイ" target="_blank" rel="noopener">导航</a></div>
             <p>从山顶俯瞰河口湖和富士山（旧名「咔嚓咔嚓山缆车」）。</p>
           </div></li>
@@ -775,7 +775,7 @@ footer{color:var(--muted);font-size:13px;text-align:center;padding:8px 16px 40px
         <ol class="tl">
           <li><time>06:30</time><div class="c"><p class="lead">在房间窗前看日出，拍晨光染红的「红富士」</p><p class="more">无风无云时湖面还有倒影（逆富士）</p></div></li>
           <li><time>07:00</time><div class="c"><p class="lead">酒店早餐，7:40 打车去河口湖站</p><p class="more">入住时把早餐约在最早一档，并请前台叫好 7:40 的出租车去河口湖站（红线巴士 9 点后才发车，约 10 分钟车程）。中午不回酒店，滑雪要用的东西一起带上。</p></div></li>
-          <li class="mv" data-i="🚃"><time>08:03</time><div class="c"><p class="lead">河口湖站 → 下吉田</p><p class="more">河口湖站坐<b>富士急行线普通车</b>，8:17 到「下吉田」站 · ¥310<span class="tag ic">刷IC</span></p></div></li>
+          <li class="mv" data-i="🚃"><time>08:03</time><div class="c"><p class="lead">河口湖站 → 下吉田</p><p class="more">河口湖站坐<b>富士急行线普通车</b>，8:17 到「下吉田」站 · 13 元<span class="tag ic">刷IC</span></p></div></li>
           <li><time>08:30–09:45</time><div class="c">
             <div class="pl"><div class="pl-b">
               <p class="pl-h"><b>忠灵塔（新仓山浅间公园）</b><button type="button" class="jp" data-addr="山梨県富士吉田市浅間2-4-1">新倉山浅間公園</button></p>
@@ -785,7 +785,7 @@ footer{color:var(--muted);font-size:13px;text-align:center;padding:8px 16px 40px
               <p class="pl-h"><b>本町通</b><button type="button" class="jp">富士吉田 本町通り</button></p>
               <p class="pl-m"><span class="r loc"><i>🚉</i><span>下吉田站步行约 5 分</span></span><span class="r"><i>📷</i><span>商店街尽头就是富士山；注意车流，别站到马路中间</span></span></p>
             </div><a class="go" href="https://www.google.com/maps/dir/?api=1&amp;travelmode=transit&amp;destination=富士吉田+本町通り" target="_blank" rel="noopener">导航</a></div>
-            <p>回程坐下吉田 9:59 的普通车，10:12 到河口湖站 · ¥310<span class="tag ic">刷IC</span></p>
+            <p>回程坐下吉田 9:59 的普通车，10:12 到河口湖站 · 13 元<span class="tag ic">刷IC</span></p>
           </div></li>
           <li><time>10:45</time><div class="c">
             <div class="pl"><div class="pl-b">
@@ -797,13 +797,13 @@ footer{color:var(--muted);font-size:13px;text-align:center;padding:8px 16px 40px
           <li><time>11:45–16:00</time><div class="c">
             <div class="pl"><div class="pl-b">
               <p class="pl-h"><b>富士天滑雪场</b><button type="button" class="jp" data-addr="山梨県南都留郡&#8203;鳴沢村字富士山8545-1">ふじてん&#8203;スノーリゾート</button></p>
-              <p class="pl-m"><span class="r loc"><i>🚌</i><span>接驳巴士约 30 分直达</span></span><span class="r"><i>⏰</i><span>缆车 9:00–16:30</span></span><span class="r"><i>💴</i><span>成人 4 小时券 ¥5,800、1 日券 ¥6,800（年末价），另付雪票卡押金 ¥500，还卡退</span></span><span class="r"><i>☎</i><span><a href="tel:+81-555-85-2000">0555-85-2000</a></span></span></p>
+              <p class="pl-m"><span class="r loc"><i>🚌</i><span>接驳巴士约 30 分直达</span></span><span class="r"><i>⏰</i><span>缆车 9:00–16:30</span></span><span class="r"><i>💴</i><span>成人 4 小时券 242 元、1 日券 284 元（年末价），另付雪票卡押金 21 元，还卡退</span></span><span class="r"><i>☎</i><span><a href="tel:+81-555-85-2000">0555-85-2000</a></span></span></p>
             </div><a class="go" href="https://www.google.com/maps/dir/?api=1&amp;travelmode=driving&amp;destination=ふじてんスノーリゾート" target="_blank" rel="noopener">导航</a></div>
-            <p>到了先换衣服、吃午饭，<b>12:30 再去租雪板</b>：下午半日价 ¥4,500，12:30 前租要按 1 日价 ¥5,500。12:45 左右开滑。</p>
+            <p>到了先换衣服、吃午饭，<b>12:30 再去租雪板</b>：下午半日价 188 元，12:30 前租要按 1 日价 230 元。12:45 左右开滑。</p>
             <ul>
               <li><b>雪票</b>：买 4 小时券就够，从第一次过闸开始算，12:45 开滑能一直用到缆车停运。</li>
-              <li><b>租雪具</b>：双板三件套（板、鞋、杖），下午半日（12:30–16:30）¥4,500；雪服上下装 ¥5,000，半日全日同价，一到就能先租来换上。要出示证件或留电话，价格以现场为准。</li>
-              <li><b>吃饭、换衣</b>：更衣室和储物柜（¥300 起）都在中心楼「センターハウス」。午饭在 2 楼「ヨーデル」吃富士山咖喱 ¥1,300，12 点后人多，到了先吃。</li>
+              <li><b>租雪具</b>：双板三件套（板、鞋、杖），下午半日（12:30–16:30）188 元；雪服上下装 209 元，半日全日同价，一到就能先租来换上。要出示证件或留电话，价格以现场为准。</li>
+              <li><b>吃饭、换衣</b>：更衣室和储物柜（13 元起）都在中心楼「センターハウス」。午饭在 2 楼「ヨーデル」吃富士山咖喱 54 元，12 点后人多，到了先吃。</li>
             </ul>
           </div></li>
           <li><time>16:00</time><div class="c"><p class="lead">收板，还雪具、退雪票卡押金、换衣服</p></div></li>
@@ -828,11 +828,11 @@ footer{color:var(--muted);font-size:13px;text-align:center;padding:8px 16px 40px
         </ul>
         <ol class="tl">
           <li><time>07:00</time><div class="c"><p class="lead">酒店早餐、退房，7:50 打车去河口湖站</p><p class="more">出租车入住时已请前台约好（红线巴士 9 点后才发车）</p></div></li>
-          <li class="mv" data-i="🚌"><time>08:30</time><div class="c"><p class="lead">河口湖 → 东京站</p><p class="more">河口湖站 → 东京站 直达高速巴士，10:27 到东京站日本桥口，步行约 5 分到八重洲南口 · 网上付款 ¥2,250<span class="tag bk">要预约</span></p></div></li>
-          <li><time>10:35</time><div class="c"><p class="lead">取新干线票、买便当</p><p class="more">在八重洲南口的新干线售票机取 SmartEX 订的纸质票，进检票口；检票口内的「PLUSTA Bento」（5:40–22:00）买便当，车上当午饭，约 ¥1,000–1,500</p></div></li>
-          <li class="mv" data-i="🚄"><time>11:30</time><div class="c"><p class="lead">东京 → 新大阪</p><p class="more">东京站坐 Nozomi 29 号（のぞみ29号，开往博多），14:00 到新大阪下车 · ¥14,920<span class="tag bk">全车指定</span></p></div></li>
+          <li class="mv" data-i="🚌"><time>08:30</time><div class="c"><p class="lead">河口湖 → 东京站</p><p class="more">河口湖站 → 东京站 直达高速巴士，10:27 到东京站日本桥口，步行约 5 分到八重洲南口 · 网上付款 94 元<span class="tag bk">要预约</span></p></div></li>
+          <li><time>10:35</time><div class="c"><p class="lead">取新干线票、买便当</p><p class="more">在八重洲南口的新干线售票机取 SmartEX 订的纸质票，进检票口；检票口内的「PLUSTA Bento」（5:40–22:00）买便当，车上当午饭，约 42–63 元</p></div></li>
+          <li class="mv" data-i="🚄"><time>11:30</time><div class="c"><p class="lead">东京 → 新大阪</p><p class="more">东京站坐 Nozomi 29 号（のぞみ29号，开往博多），14:00 到新大阪下车 · 624 元<span class="tag bk">全车指定</span></p></div></li>
           <li><time>14:00</time><div class="c">
-            <p class="lead">新大阪 → 难波，先去酒店</p><p class="more">到新大阪站，换地铁御堂筋线到「なんば」站，约 15 分 · ¥290<span class="tag ic">刷IC</span></p>
+            <p class="lead">新大阪 → 难波，先去酒店</p><p class="more">到新大阪站，换地铁御堂筋线到「なんば」站，约 15 分 · 12 元<span class="tag ic">刷IC</span></p>
             <div class="pl"><div class="pl-b">
               <p class="pl-h"><b>APA 酒店〈难波站前塔〉</b><button type="button" class="jp" data-addr="大阪府大阪市浪速区&#8203;湊町1-2-13">アパホテル＆リゾート&#8203;〈大阪なんば&#8203;駅前タワー〉</button></p>
               <p class="pl-m"><span class="r loc"><i>🚉</i><span>地铁なんば站 30 号出口步行约 2 分</span></span><span class="r"><i>🕒</i><span>15:00 入住、10:00 退房</span></span></p>
@@ -869,7 +869,7 @@ footer{color:var(--muted);font-size:13px;text-align:center;padding:8px 16px 40px
           <li><time>19:30</time><div class="c">
             <div class="pl"><div class="pl-b">
               <p class="pl-h"><b>晚餐：千房 千日前本店（大阪烧）</b><button type="button" class="jp" data-addr="大阪府大阪市中央区&#8203;難波千日前11-27 道風ビル1F～2F">千房 千日前本店</button></p>
-              <p class="pl-m"><span class="r loc"><i>🚉</i><span>地铁なんば站 2 号出口步行约 5 分，从 Card Labo 难波店走过去约 7 分</span></span><span class="r"><i>🕘</i><span>11:00–23:00（22:00 最后点餐），去年 12/30 照常营业</span></span><span class="r"><i>💴</i><span>招牌道顿堀烧 ¥1,480 起，能用支付宝、微信，能刷 IC</span></span></p>
+              <p class="pl-m"><span class="r loc"><i>🚉</i><span>地铁なんば站 2 号出口步行约 5 分，从 Card Labo 难波店走过去约 7 分</span></span><span class="r"><i>🕘</i><span>11:00–23:00（22:00 最后点餐），去年 12/30 照常营业</span></span><span class="r"><i>💴</i><span>招牌道顿堀烧 62 元起，能用支付宝、微信，能刷 IC</span></span></p>
             </div><a class="go" href="https://www.google.com/maps/dir/?api=1&amp;travelmode=transit&amp;destination=千房+千日前本店" target="_blank" rel="noopener">导航</a></div>
             <p>吃完步行约 10 分回酒店。</p>
           </div></li>
@@ -896,7 +896,7 @@ footer{color:var(--muted);font-size:13px;text-align:center;padding:8px 16px 40px
         </div><a class="go" href="https://www.google.com/maps/dir/?api=1&amp;travelmode=transit&amp;destination=ユニバーサル・スタジオ・ジャパン" target="_blank" rel="noopener">导航</a></div>
 <p class="lead" style="margin-top:12px">时间线</p>
         <ol class="tl">
-          <li class="mv" data-i="🚃"><time>开园前</time><div class="c"><p class="lead">酒店 → USJ</p><p class="more">提前约 1 小时到。酒店步行约 2 分到阪神「大阪難波」站（西检票口）→ 阪神なんば线到「西九条」约 9 分 → 换 JR 梦咲线到「ユニバーサルシティ」约 5 分 → 步行约 3 分；全程约 25 分 · ¥400<span class="tag ic">刷IC</span></p></div></li>
+          <li class="mv" data-i="🚃"><time>开园前</time><div class="c"><p class="lead">酒店 → USJ</p><p class="more">提前约 1 小时到。酒店步行约 2 分到阪神「大阪難波」站（西检票口）→ 阪神なんば线到「西九条」约 9 分 → 换 JR 梦咲线到「ユニバーサルシティ」约 5 分 → 步行约 3 分；全程约 25 分 · 17 元<span class="tag ic">刷IC</span></p></div></li>
           <li><time>入园后</time><div class="c"><p class="lead">打开 USJ 官方 App</p><p class="more">超级任天堂世界和 Express 上印了时间的项目，按票面时间去</p></div></li>
           <li><time>顺序</time><div class="c"><ol>
             <li><b>超级任天堂世界</b>：马里奥赛车、耀西冒险、咚奇刚国度（ドンキーコングのクレイジー・トロッコ，人气很高）。</li>
@@ -906,11 +906,11 @@ footer{color:var(--muted);font-size:13px;text-align:center;padding:8px 16px 40px
           <li><time>11:00</time><div class="c"><p class="lead">提前吃午饭，避开 12–13 点的饭点：园区的火鸡腿</p></div></li>
           <li><time>下午</time><div class="c"><p class="lead">小黄人乐园补拍照片、买周边</p><p class="more">季节限定：Universal Holiday Wonders（到 1/17）、《葬送的芙莉莲》联动（到 1/11）。</p></div></li>
           <li><time>16:30</time><div class="c"><p class="lead">开始往出口走，17:00 闭园</p></div></li>
-          <li class="mv" data-i="🚃"><time>17:00</time><div class="c"><p class="lead">USJ → 难波</p><p class="more">原路坐 JR、阪神回「大阪難波」站，约 25 分 · ¥400<span class="tag ic">刷IC</span></p></div></li>
+          <li class="mv" data-i="🚃"><time>17:00</time><div class="c"><p class="lead">USJ → 难波</p><p class="more">原路坐 JR、阪神回「大阪難波」站，约 25 分 · 17 元<span class="tag ic">刷IC</span></p></div></li>
           <li><time>18:00</time><div class="c">
             <div class="pl"><div class="pl-b">
               <p class="pl-h"><b>晚餐：Tsurutontan 乌冬面 宗右卫门町店</b><button type="button" class="jp" data-addr="大阪府大阪市中央区&#8203;宗右衛門町3-17">つるとんたん 宗右衛門町店</button></p>
-              <p class="pl-m"><span class="r loc"><i>🚉</i><span>阪神「大阪難波」站步行约 12 分，在道顿堀川北岸</span></span><span class="r"><i>🕘</i><span>每天 11:00 开到次日清晨，去年 12/31 照常营业</span></span><span class="r"><i>💴</i><span>招牌大判きつね乌冬 ¥980，面加到 3 份同价；带好现金</span></span></p>
+              <p class="pl-m"><span class="r loc"><i>🚉</i><span>阪神「大阪難波」站步行约 12 分，在道顿堀川北岸</span></span><span class="r"><i>🕘</i><span>每天 11:00 开到次日清晨，去年 12/31 照常营业</span></span><span class="r"><i>💴</i><span>招牌大判きつね乌冬 41 元，面加到 3 份同价；带好现金</span></span></p>
             </div><a class="go" href="https://www.google.com/maps/dir/?api=1&amp;travelmode=transit&amp;destination=つるとんたん+宗右衛門町店" target="_blank" rel="noopener">导航</a></div>
             <p>吃完步行约 16 分回酒店，早点睡。</p>
           </div></li>
@@ -947,7 +947,7 @@ footer{color:var(--muted);font-size:13px;text-align:center;padding:8px 16px 40px
           <li><time>11:00</time><div class="c">
             <div class="pl"><div class="pl-b">
               <p class="pl-h"><b>南海难波站 → 关西机场</b><button type="button" class="jp">南海なんば駅</button></p>
-              <p class="pl-m"><span class="r loc"><i>🚃</i><span>空港急行约 44 分 · ¥970 · 不用订座<span class="tag ic">刷IC</span></span></span></p>
+              <p class="pl-m"><span class="r loc"><i>🚃</i><span>空港急行约 44 分 · 41 元 · 不用订座<span class="tag ic">刷IC</span></span></span></p>
             </div><a class="go" href="https://www.google.com/maps/dir/?api=1&amp;travelmode=transit&amp;destination=南海なんば駅" target="_blank" rel="noopener">导航</a></div>
           </div></li>
           <li><time>12:00</time><div class="c"><p class="lead">到关西机场</p><p class="more">① 先去海关自助机做免税品带出确认（要托运的必须在托运前办）<br>② 再值机、托运、安检、出境</p></div></li>
@@ -962,58 +962,58 @@ footer{color:var(--muted);font-size:13px;text-align:center;padding:8px 16px 40px
     <h2>交通总表</h2>
     <div class="segs">
       <div class="seg">
-        <div class="seg-h"><span>12/26</span><b>羽田 T3 → 新宿</b></div>
+        <div class="seg-h"><span>12/26</span><b>成田 T2 → 新宿</b></div>
         <ul>
-          <li><b>京急</b>到品川，换 <b>JR 山手线</b> · 约 45–55 分 · IC 约 ¥580<span class="tag ic">刷IC</span></li>
+          <li><b>N'EX 成田特快</b> 空港第2ビル站 → 新宿直达 · 约 1 小时 25 分 · 139 元 · 到站后在售票机或 JR 东日本旅行服务中心买票，不用提前订，不能只刷 IC<span class="tag bk">全车指定</span></li>
         </ul>
       </div>
       <div class="seg">
         <div class="seg-h"><span>12/27</span><b>东京市内</b></div>
         <ul>
-          <li>新宿 → 秋叶原：<b>JR 中央·总武线</b>（黄色）直达 · 约 20 分 · 约 ¥210<span class="tag ic">刷IC</span></li>
-          <li>秋叶原 → 原宿：<b>JR 总武线</b>到代々木换<b>山手线</b> · 约 25 分 · 约 ¥210<span class="tag ic">刷IC</span></li>
+          <li>新宿 → 秋叶原：<b>JR 中央·总武线</b>（黄色）直达 · 约 20 分 · 约 9 元<span class="tag ic">刷IC</span></li>
+          <li>秋叶原 → 原宿：<b>JR 总武线</b>到代々木换<b>山手线</b> · 约 25 分 · 约 9 元<span class="tag ic">刷IC</span></li>
           <li>原宿 → 涩谷：沿 Cat Street 步行约 20 分</li>
-          <li>涩谷 → 新宿：<b>JR 山手线</b> · 约 7 分 · 约 ¥200<span class="tag ic">刷IC</span></li>
+          <li>涩谷 → 新宿：<b>JR 山手线</b> · 约 7 分 · 约 8 元<span class="tag ic">刷IC</span></li>
         </ul>
       </div>
       <div class="seg fj">
         <div class="seg-h"><span>12/28</span><b>新宿 → 河口湖</b></div>
         <ul>
-          <li><b>富士回游 3号</b>（JR 直通特急）新宿 7:30 → 河口湖 9:28 · えきねっと网上无票 ¥4,100<span class="tag bk">全车指定·要预约</span></li>
+          <li><b>富士回游 3号</b>（JR 直通特急）新宿 7:30 → 河口湖 9:28 · えきねっと网上无票 171 元<span class="tag bk">全车指定·要预约</span></li>
         </ul>
       </div>
       <div class="seg fj">
         <div class="seg-h"><span>12/28–29</span><b>河口湖周边</b></div>
         <ul>
-          <li><b>周游巴士 2 日券</b> ¥2,000：12/28 在河口湖站的巴士柜台买，用到 12/29 傍晚回酒店，上车出示即可，不用预约</li>
+          <li><b>周游巴士 2 日券</b> 84 元：12/28 在河口湖站的巴士柜台买，用到 12/29 傍晚回酒店，上车出示即可，不用预约</li>
           <li><b>红线</b>（酒店、大石公园、八音盒之森、缆车）约 9:00 起、15 分钟一班；河口湖站 → 「久保田一竹美術館」站约 21 分。年末可能按特别时刻运行，出发前查富士急官网</li>
-          <li><b>富士急行线普通车</b> 12/29 河口湖 8:03 → 下吉田 8:17（忠灵塔），回程 9:59 → 10:12 · 单程 ¥310<span class="tag ic">刷IC</span></li>
-          <li><b>富士天接驳巴士</b> 河口湖站前 → 富士天约 30 分：去程 11:15、回程 16:45 · 往返 ¥4,400（不卖单程，网上刷信用卡预付，不能刷 IC）<span class="tag bk">要预约</span></li>
-          <li><b>出租车</b> 酒店 → 河口湖站：约 10 分 · 约 ¥2,000–2,600 · 12/29、12/30 早上各一趟，入住时请前台一起约好</li>
+          <li><b>富士急行线普通车</b> 12/29 河口湖 8:03 → 下吉田 8:17（忠灵塔），回程 9:59 → 10:12 · 单程 13 元<span class="tag ic">刷IC</span></li>
+          <li><b>富士天接驳巴士</b> 河口湖站前 → 富士天约 30 分：去程 11:15、回程 16:45 · 往返 184 元（不卖单程，网上刷信用卡预付，不能刷 IC）<span class="tag bk">要预约</span></li>
+          <li><b>出租车</b> 酒店 → 河口湖站：约 10 分 · 约 84–109 元 · 12/29、12/30 早上各一趟，入住时请前台一起约好</li>
         </ul>
       </div>
       <div class="seg os">
         <div class="seg-h"><span>12/30</span><b>河口湖 → 东京站 → 新大阪</b></div>
         <ul>
-          <li><b>高速巴士</b> 河口湖站 8:30 → 东京站日本桥口 10:27 · 高速バスネット网上付款 ¥2,250<span class="tag bk">要预约</span></li>
-          <li><b>Nozomi 29 号</b> 东京 11:30 → 新大阪 14:00 · 12/30 是最繁忙期 · SmartEX 指定席 ¥14,920<span class="tag bk">全车指定·要预约</span></li>
-          <li>新大阪 → なんば：<b>地铁御堂筋线</b> · 约 15 分 · ¥290，30 号出口步行约 2 分到酒店<span class="tag ic">刷IC</span></li>
+          <li><b>高速巴士</b> 河口湖站 8:30 → 东京站日本桥口 10:27 · 高速バスネット网上付款 94 元<span class="tag bk">要预约</span></li>
+          <li><b>Nozomi 29 号</b> 东京 11:30 → 新大阪 14:00 · 12/30 是最繁忙期 · SmartEX 指定席 624 元<span class="tag bk">全车指定·要预约</span></li>
+          <li>新大阪 → なんば：<b>地铁御堂筋线</b> · 约 15 分 · 12 元，30 号出口步行约 2 分到酒店<span class="tag ic">刷IC</span></li>
         </ul>
       </div>
       <div class="seg os">
         <div class="seg-h"><span>12/31</span><b>酒店 ⇄ USJ</b></div>
         <ul>
-          <li>阪神「大阪難波」→「西九条」约 9 分 ¥220，换 <b>JR 梦咲线</b>到「ユニバーサルシティ」约 5 分 ¥180；单程约 25 分 · ¥400，不用订座<span class="tag ic">刷IC</span></li>
+          <li>阪神「大阪難波」→「西九条」约 9 分 · 9 元，换 <b>JR 梦咲线</b>到「ユニバーサルシティ」约 5 分 · 8 元；单程约 25 分 · 17 元，不用订座<span class="tag ic">刷IC</span></li>
         </ul>
       </div>
       <div class="seg os">
         <div class="seg-h"><span>1/1</span><b>难波 → 关西机场</b></div>
         <ul>
-          <li><b>南海 空港急行</b> 约 44 分 · ¥970 · 不用订座<span class="tag ic">刷IC</span></li>
+          <li><b>南海 空港急行</b> 约 44 分 · 41 元 · 不用订座<span class="tag ic">刷IC</span></li>
         </ul>
       </div>
     </div>
-    <p class="hint">不推荐 JR Pass：7 日券官网 ¥50,000，坐 Nozomi 还要补 ¥4,960；本行程只坐一次新干线（约 ¥15,000），富士急、周游巴士、南海都不含，回不了本。</p>
+    <p class="hint">不推荐 JR Pass：7 日券官网 2,090 元，坐 Nozomi 还要补 207 元；本行程只坐一次新干线（约 630 元），富士急、周游巴士、南海都不含，回不了本。</p>
   </section>
 
   <!-- 卡店 -->
